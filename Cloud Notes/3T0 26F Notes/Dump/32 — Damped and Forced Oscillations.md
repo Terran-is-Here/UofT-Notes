@@ -1,6 +1,6 @@
 ---
-updated_at: 2026-11-28T12:48:54.602-05:00
-edited_seconds: 900
+updated_at: 2026-11-28T13:00:06.673-05:00
+edited_seconds: 1040
 course: PHY180H1
 tags:
   - PHY180H1
@@ -104,5 +104,31 @@ $$
 $$
 Where the term $F_{0}\sin (\omega t)$ represents the driving force applied to our system. We thus note that the system's **steady state solution** is given by the following expression: 
 $$
-x(t) = A\cos
+x(t) = A\cos(\omega t+\phi)
 $$
+
+Verifying this solution: 
+$$
+\begin{align}
+x  & = A\cos(\omega t+\phi) \\
+\dot{x} & = -A\omega \sin(\omega t+\phi) \\
+\ddot{x} & = -A\omega^{2}\cos(\omega t+\phi)
+\end{align}
+$$
+Substituting these back in: 
+$$
+\begin{align}
+-kA\cos(\omega t+\phi) + bA\omega \sin(\omega t+\phi) + F_{0}\sin(\omega t)  & = -mA\omega^{2}\cos(\omega t+\phi) \\
+F_{0}\sin(\omega t) & = -mA\omega^{2}\cos(\omega t+\phi) - bA\omega \sin(\omega t+\phi) + kA\cos(\omega t+\phi) \\
+ F_{0}\sin(\omega t)& = A(-m\omega^{2}\cos(\omega t+\phi) - b\omega \sin(\omega t+\phi) + k\cos(\omega t+\phi)) \\
+ \frac{F_{0}}{A}\sin(\omega t)  & =[k-m\omega^{2}]\cos(\omega t+\phi) - b\omega \sin(\omega t+\phi) \\
+  & = [k-m\omega^{2}](\cos(\omega t)\cos(\phi) - \sin(\omega t)\sin (\phi)) - b\omega(\sin (\omega t)\cos(\phi) + \sin(\phi)\cos(\omega t)) \\
+ \frac{F_{0}}{A}\sin (\omega t) & = [k-m^{2}]\cos(\omega t)\cos \phi - [k-m^{2}]\sin(\omega t)\sin \phi - b\omega \sin(\omega t)\cos \phi -b\omega \sin(\phi)\cos(\omega t) \\
+  
+ \vdots \\
+ A  & = \frac{F_{0}}{\sqrt{ m^{2}(\omega^{2}-\omega^{2}_{0})^{2} + b^{2}\omega^{2} }}
+\end{align}
+$$
+> I still need to finish these later. 
+
+Where $\omega_{0}$ still represents the natural frequency of our system, that is $\omega_{0}=  \sqrt{ \frac{k}{m} }$, assuming that Hooke's Law is still the force providing the restoring force for our simple harmonic oscillator. 
