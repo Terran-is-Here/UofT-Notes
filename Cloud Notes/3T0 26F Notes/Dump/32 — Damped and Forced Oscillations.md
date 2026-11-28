@@ -1,6 +1,6 @@
 ---
-updated_at: 2026-11-28T12:08:49.363-05:00
-edited_seconds: 120
+updated_at: 2026-11-28T12:28:38.652-05:00
+edited_seconds: 490
 course: PHY180H1
 tags:
   - PHY180H1
@@ -18,4 +18,62 @@ Next: [[33 — Travelling and Transverse Waves]]
 
 ---
 # Pre-Lecture Notes
-##
+## Damped Oscillations
+Recall our earlier differential equation pertaining to SHM: 
+$$
+\ddot{x} = -Cx \lor \frac{d^{2}x}{dt^{2}} = -Cx
+$$
+Note that this assumes that for some oscillation, this continues endlessly. In the real world, some other force normally exists to dampen the motion such that it eventually ceases. In the case in which we have a dampened system, we must now consider the following mechanical system. 
+
+Assuming that a harmonic oscillator is provided by a spring force, and is affected by some damping force proportional to the velocity of the object, then: 
+$$
+ma = -bv - kx
+$$
+Where both of these act *opposite to* the direction of motion. Rewriting this in terms of a differential (specifically a Homogenous? second order differential?) then: 
+$$
+m\ddot{x} + b\dot{x} + kx = 0
+$$
+Or: 
+$$
+m\frac{d^{2}x}{dt^{2}} + b \frac{dx}{dt} + kx = 0
+$$
+Where the solution to this differential is given by the following: 
+$$
+x = A_{0}e^{-\frac{b}{2m}t}\cos(\omega t+\phi)
+$$
+
+Verification
+Noting that $x$ is given by the following expression, then differentiating it twice gives us: 
+$$
+\begin{align}
+x  & = A_{0}e^{-\frac{b}{2m}t}\cos(\omega t+\phi) \\
+\dot{x} & = A_{0}\left( e^{\frac{-b}{2m}t}(-\omega\sin(\omega t +\phi)) + e^{\frac{-b}{2m}t}\left( -\frac{b}{2m} \right)\cos(\omega t+\phi) \right) \\
+ & =A_{0}\left(-\omega e^{\frac{-b}{2m}t}\sin(\omega t+\phi) - \frac{e^{\frac{-b}{2m}t}b}{2m}\cos(\omega t+\phi)\right) \\
+\ddot{x} & = A_{0}\left( -\omega^{2}e^{\frac{-b}{2m}t}\cos(\omega t+\phi) +\cancel{ \omega\frac{e^{\frac{-b}{2m}t}bt}{2m}\sin(\omega t+\phi) - \omega \frac{e^{\frac{-b}{2m}t}bt}{2m}\sin(\omega t+\phi) } +\frac{b}{2m} 
+ \right)
+\end{align}
+$$
+Plugging these expressions in: 
+$$
+\begin{align}
+m
+\end{align}
+$$
+
+
+> Ok in hindsight, I will **not** be fully solving this, at least for now. Will be something I do over winter break though. 
+
+### Angular Frequencies
+Note that this is the solution if and only if: 
+$$
+\omega = \sqrt{ \frac{k}{m}- \left( \frac{b}{2m} \right)^{2} }
+$$
+Recall that from the previous note, we found that the angular frequency of an object in SHM, with Hooke's Law is given by the following: 
+$$
+\ddot{x} = -\frac{k}{m}x \implies \omega_{0} = \sqrt{ \frac{k}{m} }
+$$
+Thus we find that: 
+$$
+\omega = \sqrt{ \omega_{0}^{2} - \left( \frac{b}{2m} \right)^{2} }
+$$
+Where $\omega_{0}$ represents the **natural angular frequency** of a piece of material. 
