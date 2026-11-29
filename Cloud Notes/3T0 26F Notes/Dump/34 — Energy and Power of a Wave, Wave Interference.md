@@ -1,6 +1,6 @@
 ---
-updated_at: 2026-11-29T16:50:46.246-05:00
-edited_seconds: 780
+updated_at: 2026-11-29T17:11:38.611-05:00
+edited_seconds: 910
 course: PHY180H1
 tags:
   - PHY180H1
@@ -138,3 +138,40 @@ For instance, for a spherical geometry, then this is given by:
 $$
 I = \frac{P}{4\pi r^{2}}
 $$
+## Wave Interference
+Recall from the Linear Wave Equation that: 
+$$
+\frac{\partial^{2}y(x,t)}{\partial x^{2}} = \frac{1}{v^{2}} \frac{\partial^{2}y(x,t)}{\partial t^{2}} \lor \frac{\partial^{2}y(x,t)}{\partial x^{2}} = \frac{\ddot{y}}{v^{2}}
+$$
+Recall how, for any wave function $y(x,t) = f(x \mp vt)$, if the argument is linear, this acts as a valid solution to this expression. Note as well that if this is true for two wave functions, then their corresponding sum is also a solution to the wave equation. 
+
+* Note for mechanical waves, this is only true if the corresponding amplitudes are reasonably small. If they are too large, the corresponding restoring force will become non-linear. 
+
+Waves can therefore be superimposed either constructively or destructively (i.e. amplitudes are added / amplitudes are subtracted). For instance, take the Superposition of Sinusoidal Waves which have a differing phase shift, that is: 
+$$
+\begin{align}
+y_{1}(x,t) & = A\sin(kx - \omega t + \phi) \\
+y_{2}(x,t) & = A\sin(kx-\omega t)
+\end{align}
+$$
+The resulting wave equation of their sum can be expressed as: 
+$$
+y_\text{R}(x,t) = A\sin(kx-\omega t+\phi) + A\sin(kx-\omega t)
+$$
+To simplify this, we introduce the following trigonometric identity: 
+$$
+\sin a + \sin b = 2\sin\left( \frac{a+b}{2} \right)\cos\left( \frac{a-b}{2} \right)
+$$
+Setting $a = kx - \omega t + \phi$ and $b = kx-\omega t$, then we realize that our expression above takes this form, then: 
+$$
+\begin{align}
+y_\text{R}(x,t) & = 2A\sin\left( \frac{kx-\omega t+\phi+kx-\omega t}{2} \right)\cos\left( \frac{\cancel{ kx-\omega t }+\phi\cancel{ -kx+\omega t }}{2} \right) \\
+ & =2A\sin\left( \frac{2kx-2\omega t+\phi}{2} \right)\cos\left( \frac{\phi}{2} \right) \\
+y_\text{R}(x,t) & = 2A\cos\left( \frac{\phi}{2} \right)\sin\left( kx-\omega t + \frac{\phi}{2} \right) \\
+ & =\left[ 2A\cos\left( \frac{\phi}{2} \right) \right]\sin\left( kx-\omega t+\frac{\phi}{2} \right)
+\end{align}
+$$
+Or in other words, we note that the corresponding wave has the same wave number and angular frequency, an amplitude of $2A\cos\left( \frac{\phi}{2} \right)$, and a phase shift equal to half of the original wave function's phase shift. Note what this implies: 
+* If $\phi=0$, then our waves double their corresponding amplitude ($2A\cos\left( \frac{0}{2} \right) \to 2A$)
+* If $\phi = \pi = 180\degree$, then our waves have destructive interference. ($2A\cos\left( \frac{\pi}{2} \right)\to 2A(0) = 0$). 
+
