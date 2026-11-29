@@ -1,6 +1,6 @@
 ---
-updated_at: 2026-11-29T16:31:17.248-05:00
-edited_seconds: 460
+updated_at: 2026-11-29T16:50:46.246-05:00
+edited_seconds: 780
 course: PHY180H1
 tags:
   - PHY180H1
@@ -84,8 +84,57 @@ $$
 Substituting $m = \mu\Delta x$, then: 
 $$
 \begin{align}
-K  & = \frac{1}{2}mv_\text{y}^{2} & m & =\mu\Delta x \\
-K & = \frac{1}{2}\mu\Delta xv_\text{y}^{2} & v_\text{y}  & =\dot{y} =-A\omega \cos(kx-\omega t) \\
-K & = \frac{1}{2}\mu \Delta x
+\Delta K  & = \frac{1}{2}mv_\text{y}^{2} & m & =\mu\Delta x \\
+\Delta K & = \frac{1}{2}\mu\Delta xv_\text{y}^{2} & v_\text{y}  & =\dot{y} =-A\omega \cos(kx-\omega t) \\
+\Delta K & = \frac{1}{2}\mu \Delta x(-A\omega \cos(kx-\omega t))^{2}  & \Delta x & \to dx \implies \Delta x \to dk\\
+dK& =\frac{1}{2}\mu dxA^{2}\omega^{2}\cos ^{2}(kx-\omega t)  \\
+
 \end{align}
+$$
+From here, we can consider integrating over the length of a wavelength, then we note that we now set $\cos ^{2}(kx-\omega t) \to \cos ^{2}(kx)$
+$$
+\begin{align}
+\int_{0}^{k_{\lambda}} dK  & =\int_{0}^{\lambda}\frac{1}{2}\mu A^{2}\omega^{2}\cos ^{2}(kx)\,dx \\
+K_{\lambda} & = \frac{1}{2}\mu A^{2}\omega^{2}\int_{0}^{\lambda}\cos ^{2}(kx)dx \\
+ & =\frac{1}{2}\mu A^{2}\omega^{2}\left[ \frac{1}{2}x + \frac{1}{4k}\sin ^{2}(2kx) \right]_{0}^{\lambda} \\
+ & =\frac{1}{2}\mu A^{2}\omega^{2}\left[ \frac{1}{2}\lambda + \cancel{ \frac{1}{4k}\sin ^{2}(2k\lambda) - \frac{1}{4k}\sin ^{2}(0) } \right] \\
+ K_{\lambda}& = \frac{1}{4}\mu A^{2}\omega^{2}\lambda
+\end{align}
+$$
+Note as well that our function will have some restoring spring force. Recall from [[30 — Simple Harmonic Motion]] that: 
+$$
+\omega = \sqrt{ \frac{k_{s}}{m} } \implies \omega^{2}m= k_{s}
+$$
+Thus, for some mass member. Note that since this is in terms of a sinusoidal function, then $y=Asin(kx)$ for a wavelength, thus: 
+$$
+\begin{align}
+\Delta U & = \frac{1}{2}k_{s}y^{2} \\
+ & =\frac{1}{2}\Delta m\omega^{2}y^{2} \\
+ \Delta U& =\frac{1}{2}\mu\Delta x\omega^{2}y^{2} \\
+ \Delta U & = \frac{1}{2}\mu \omega^{2}A^{2}\sin ^{2}(kx)\Delta x & \Delta x \to dx & \implies \Delta U \to dU \\
+ dU & = \frac{1}{2}\mu \omega^{2}A^{2}\sin ^{2}(kx)dx \\
+ \int_{0}^{U_{\lambda}} dU & = \int_{0}^{\lambda} \frac{1}{2}\mu \omega^{2}A^{2}\sin ^{2}(kx)\,dx \\
+ U_{\lambda} & = \frac{1}{2}\mu \omega^{2}A^{2}\int_{0}^{\lambda}\sin ^{2}(kx)\,dx \\
+  & =\frac{1}{2}\mu \omega^{2}A^{2}\left[ \frac{1}{2}\lambda \right] = \frac{1}{4}\mu A^{2}\omega^{2}\lambda
+\end{align}
+$$
+Noting that the total energy for a wavelength is the sum of these terms: 
+$$
+E_{T\lambda} = \frac{1}{4}\mu A^{2}\omega^{2}\lambda + \frac{1}{4}\mu A^{2}\omega^{2}\lambda = \frac{1}{2}\mu A^{2}\omega^{2}\lambda
+$$
+And the average power for this is in terms of the time to travel one wavelength, or in other words, some period $T$, thus: 
+$$
+P_{avg} = \frac{E_{T\lambda}}{T} = \frac{\mu A^{2}\omega^{2}}{4} \frac{\lambda}{T} = \frac{1}{4}\mu A^{2}\omega^{2}v
+$$
+
+### Intensity 
+Note that we define the concept of intensity as the power per unit area: 
+$$
+I = \frac{P}{A}
+$$
+Where $A$ is dependent on how we define our terms of where our wave is actually operating in, and $P$ is the power carried by a wave through that area. Intensity is in terms of $[\text{watt}][D]^{-2}$. 
+
+For instance, for a spherical geometry, then this is given by: 
+$$
+I = \frac{P}{4\pi r^{2}}
 $$
