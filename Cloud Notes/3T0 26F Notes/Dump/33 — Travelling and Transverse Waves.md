@@ -1,6 +1,6 @@
 ---
-updated_at: 2026-11-29T15:46:54.008-05:00
-edited_seconds: 790
+updated_at: 2026-11-29T15:55:43.889-05:00
+edited_seconds: 810
 course: PHY180H1
 tags:
   - PHY180H1
@@ -10,7 +10,7 @@ Week: 12
 ---
 Hub: [[PHY180 Hub]]
 Previous: [[32 — Damped and Forced Oscillations]]
-Next: 
+Next: [[34 — Energy and Power of a Wave, Wave Interference]]
 > [!quote] Recommended Reading 
 > Section 16.1, 16.2 of University Physics
 > [[12.1 — Multivariable Calculus (PHY180)]] (Partial Derivatives)

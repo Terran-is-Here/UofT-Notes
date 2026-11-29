@@ -1,12 +1,14 @@
 ---
 course: PHY180H1
-updated_at: 2026-11-21T22:45:21.655-05:00
-edited_seconds: 10
+updated_at: 2026-11-29T15:57:29.533-05:00
+edited_seconds: 30
 ---
-
 # Classical Mechanics Hub 
 "Everything in physics that isn't Quantum nor Chemistry".
 
+## Prerequisite Course Hubs: 
+* N/A
+## Course Information
 ### Professor / TAs
 * Jason Harlow (he/him..?)
 	* jason.harlow@utoronto.ca
@@ -21,9 +23,7 @@ Harlow's Office Hours:
 | Wednesdays | 12:10PM - 1:00PM | in Person, @MP125B |
 | Thursdays  | 5:00-5:30PM      | in Person, @MP103  |
 | Fridays    | 5:00 - 5:30PM    | in Person, @MP203  |
-
-### Course Info
-Mark Breakdown: 
+### Mark Breakdown
 
 | Assessment / Deliverable       | Weight | Dates                                                     |
 | ------------------------------ | ------ | --------------------------------------------------------- |
@@ -39,7 +39,7 @@ Mark Breakdown:
 ### Materials 
 * Syllabus: [[PHY180_Syllabus_Fall 2026.pdf]]
 * Textbook [[university-physics-volume-1_-_WEB.pdf|University Physics Vol.1]]
-### All Classical Mechanics Notes
+# All Classical Mechanics Notes
 ```dataview
 TABLE WITHOUT ID
   file.link AS "Note Name",
