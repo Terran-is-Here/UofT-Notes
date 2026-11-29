@@ -1,6 +1,6 @@
 ---
-updated_at: 2026-11-29T15:11:38.199-05:00
-edited_seconds: 430
+updated_at: 2026-11-29T15:31:01.294-05:00
+edited_seconds: 540
 course: PHY180H1
 tags:
   - PHY180H1
@@ -90,7 +90,7 @@ kx \mp\omega t + \phi
 $$
 Corresponds to the *phase* of the function, primarily as some function of $t$. This is mainly important when we get to deal with the concept that waves can either constructively or destructively interfere with each other when they meet. 
 
-### Velocity and Acceleration
+### Partial Derivatives
 Recall our solution to the Linear Wave Motion equation that we derived in terms of $\sin$: 
 $$
 y(x,t) = A\sin(kx \mp\omega t + \phi)
@@ -104,4 +104,32 @@ $$
  & = -A\omega^{2}\sin(kx - \omega t + \phi)
 \end{align}
 $$
-Where we let $|-A\omega| = v_{max}$
+Where we let $|A\omega| = v_{max}$, and $|A\omega^{2}| = a_{max}$. You should realize that these are the same terms that we originally had for our previous equations of simple harmonic motion, thus: 
+$$
+\begin{align}
+\dot{y}(x,t) = \frac{\partial y(x,t)}{\partial t} = -A\omega \cos(kx-\omega t+\phi)  & = -v_{max}\cos(kx-\omega t+\phi)\\
+\ddot{y}(x,t) = \frac{\partial^{2}y(x,t)}{\partial t^{2}} = -A\omega^{2}\sin(kx-\omega t+\phi) & = -a_{max}\sin(kx-\omega t+\phi) \\
+a_{max}=  A\omega^{2}, v_{max}=A\omega
+\end{align}
+$$
+
+Consider now taking this in terms of a Spatial Derivative. Then our function is equivalent to the slope and curvature of our wave at some certain point: 
+$$
+\begin{align}
+\frac{\partial y}{\partial x}  & = Ak\cos(kx-\omega t+\phi) \\
+\frac{\partial^{2}y}{\partial x^{2}} & = -Ak^{2}\sin(kx-\omega t+\phi)
+\end{align}
+$$
+Note that now, if we take the ratio between the curvature and the acceleration, then: 
+$$
+\begin{align}
+\frac{\frac{\partial^{2}y}{\partial x^{2}}}{\ddot{y}}  & = \frac{\cancel{ -A }k^{2}\cancel{ \sin(kx-\omega t+\phi) }}{\cancel{ -A }\omega^{2}\cancel{ \sin(kx-\omega t+\phi) }} \\
+\frac{\partial^{2}y}{\partial x^{2}} & = \ddot{y} \frac{k^{2}}{\omega^{2}} & \frac{k^{2}}{\omega^{2}} = \frac{1}{v^{2}} \\
+\frac{\partial^{2}y}{\partial x^{2}} & = \frac{1}{v^{2}} \frac{\partial^{2}y}{\partial t^{2}}
+\end{align}
+$$
+This equation here is the Linear Wave Equation: 
+$$
+\boxed{\frac{\partial^{2}y}{\partial x^{2}} = \frac{1}{v^{2}}\ddot{y}}
+$$
+Where $y(x,t) = f(x \mp vt)$ serves as a solution to this problem. Note that this has the crucial implication that l
