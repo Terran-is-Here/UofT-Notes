@@ -1,6 +1,6 @@
 ---
-updated_at: 2026-11-29T15:31:01.294-05:00
-edited_seconds: 540
+updated_at: 2026-11-29T15:46:54.008-05:00
+edited_seconds: 790
 course: PHY180H1
 tags:
   - PHY180H1
@@ -132,4 +132,56 @@ This equation here is the Linear Wave Equation:
 $$
 \boxed{\frac{\partial^{2}y}{\partial x^{2}} = \frac{1}{v^{2}}\ddot{y}}
 $$
-Where $y(x,t) = f(x \mp vt)$ serves as a solution to this problem. Note that this has the crucial implication that l
+Where $y(x,t) = f(x \mp vt)$ serves as a solution to this problem. Note that this has the crucial implication that linear wave functions can be algebraically added with each other: 
+
+$$
+\begin{align}
+\frac{\partial^{2}(f+g)}{\partial x^{2}} = \frac{1}{v^{2}} \frac{\partial^{2}(f+g)}{\partial t^{2}} \\
+\frac{\partial^{2}f}{\partial x^{2}} + \frac{\partial^{2}g}{\partial x^{2}} = \frac{1}{v^{2}} \left[ \frac{\partial^{2}f}{\partial t^{2}} + \frac{\partial^{2}g}{\partial t^{2}} \right]
+\end{align}
+$$
+Or in other words, the sum of a set of linear wave function is itself, a linear wave function. In other words, If: 
+$$
+\begin{align}
+ & y_{1}(x,t) = f(x \mp vt), y_{2}(x,t) = g(x\mp vt) \\
+ & \implies  Ay_{1}(x,t) + By_{2}(x,t)
+\end{align}
+
+$$
+Is also a solution to our linear wave equation above. This is otherwise known as the Principle of Superposition. 
+### Example
+For instance, consider the following system of equations. This is transcribed from the textbook's own example section: 
+
+>Consider a very long string held taut by two students, one on each end. Student A oscillates the end of the string producing a wave modeled with the wave function $y_{1}(x,t) = A\sin(kx-\omega t)$ and student B oscillates the string producing at twice the frequency, moving in the opposite direction. Both waves move at the same speed $v=\frac{\omega}{k}$ The two waves interfere to form a resulting wave whose wave function is $y_\text{R}(x,t) = y_{1}(x,t) + y_{2}(x,t)$. Find the velocity of the resulting wave using the linear wave equation. 
+
+We first need to determine our two terms, thus: 
+$$
+\begin{align}
+y_{1}(x,t) & = A\sin(kx-\omega t) & \iff y_{2}\text{'s } \omega = 2\omega, \implies y_{2}\text{'s } k = 2k \\
+y_{2}(x,t)  & = A\sin(2kx + 2\omega t)
+\end{align}
+$$
+Thus, finding the resulting function $y_R$ and determining it's partial derivatives: 
+$$
+\begin{align}
+y_\text{R} (x,t) & = A\sin(kx-\omega t) + A\sin(2kx+2\omega t) \\
+\frac{\partial y_\text{R}(x,t)}{\partial t} & = -A\omega \cos(kx-\omega t) + 2A\omega\cos(2kx+2\omega t) \\
+\ddot{y}=\frac{\partial^{2}y_\text{R}(x,t)}{\partial t^{2}} & =  -A\omega^{2}\sin(kx-\omega t) -4A\omega^{2}\cos(2kx+2\omega t) \\
+\frac{\partial y_\text{R}(x,t)}{\partial x}  & = Ak\cos(kx-\omega t) + 2Ak\cos(2kx+2\omega t) \\
+\frac{\partial^{2}y_\text{R}(x,t)}{\partial x^{2}} & = -Ak^{2}\sin(kx-\omega t) - 4Ak^{2}\cos(2kx+2\omega t)
+\end{align}
+$$
+Recalling the linear wave equation then: 
+$$
+\frac{\partial^{2}y}{\partial x^{2}} = \frac{1}{v^{2}}\ddot{y}
+$$
+Substituting in, then: 
+$$
+\begin{align}
+-Ak^{2}\sin(kx-\omega t) - 4Ak^{2}\cos(2kx+2\omega t)  & =\frac{1}{v^{2}}[-A\omega^{2}\sin(kx-\omega t) -4A\omega^{2}\cos(2kx+2\omega t)] \\
+\cancel{ -A }k^{2}\cancel{ [\sin(kx-\omega t) +4\cos(2kx+2\omega t)]   }& = \cancel{ - }\frac{\cancel{ A }\omega^{2}}{v^{2}}\cancel{ [\sin(kx-\omega t) +4\cos(2kx+2\omega t)] } \\
+k^{2} & = \frac{\omega^{2}}{v^{2}} \\
+v^{2} & = \frac{\omega^{2}}{k^{2}} \implies |v| = \frac{\omega}{k}
+\end{align}
+$$
+Which is as expected. 
