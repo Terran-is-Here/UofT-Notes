@@ -1,6 +1,6 @@
 ---
-updated_at: 2026-11-29T17:11:38.611-05:00
-edited_seconds: 910
+updated_at: 2026-11-29T18:20:12.061-05:00
+edited_seconds: 960
 course: PHY180H1
 tags:
   - PHY180H1
@@ -50,9 +50,9 @@ $$
 \begin{align}
 \Delta ma & = F_{T}\left[ \left[ \frac{\partial y}{\partial x} \right]_{x_{2}} - \left[ \frac{\partial y}{\partial x} \right]_{x_{1}}  \right] & \Delta m  & = \mu\Delta x, a = \ddot{y}\\
 \mu\Delta x\ddot{y} & = F_{T}\left[ \left[ \frac{\partial y}{\partial x} \right]_{x_{2}} - \left[ \frac{\partial y}{\partial x} \right]_{x_{1}}  \right] \\
-\ddot{y} & = \frac{F_{T}}{\mu} * \frac{1}{\Delta x}\left[ \left[ \frac{\partial y}{\partial x} \right]_{x_{2}} - \left[ \frac{\partial y}{\partial x} \right]_{x_{1}}  \right] & \ddot{y}  & = \frac{\partial^{2}y}{\partial x^{2}} \\
-\frac{\partial^{2}y}{\partial x^{2}} & =\frac{F_{T}}{\mu} * \frac{1}{\Delta x}\left[ \left[ \frac{\partial y}{\partial x} \right]_{x_{2}} - \left[ \frac{\partial y}{\partial x} \right]_{x_{1}}  \right] &  & \lim_{ \Delta x \to 0 }  \frac{1}{\Delta x}\left[ \left[ \frac{\partial y}{\partial x} \right]_{x_{2}} - \left[ \frac{\partial y}{\partial x} \right]_{x_{1}}  \right] = \frac{\partial^{2}x}{\partial x^{2}} \\
-\frac{\mu}{F_\text{T}} \frac{\partial^{2}y}{\partial x^{2}} & =   \frac{\partial^{2}x}{\partial x^{2}} &  & \boxed{\frac{\partial^{2}y}{\partial x^{2}} = \frac{1}{v^{2}}\ddot{y}} \\
+\ddot{y} & = \frac{F_{T}}{\mu} * \frac{1}{\Delta x}\left[ \left[ \frac{\partial y}{\partial x} \right]_{x_{2}} - \left[ \frac{\partial y}{\partial x} \right]_{x_{1}}  \right] & \ddot{y}  & = \frac{\partial^{2}y}{\partial t^{2}} \\
+\frac{\partial^{2}y}{\partial t^{2}} & =\frac{F_{T}}{\mu} * \frac{1}{\Delta x}\left[ \left[ \frac{\partial y}{\partial x} \right]_{x_{2}} - \left[ \frac{\partial y}{\partial x} \right]_{x_{1}}  \right] &  & \lim_{ \Delta x \to 0 }  \frac{1}{\Delta x}\left[ \left[ \frac{\partial y}{\partial x} \right]_{x_{2}} - \left[ \frac{\partial y}{\partial x} \right]_{x_{1}}  \right] = \frac{\partial^{2}y}{\partial x^{2}} \\
+\frac{\mu}{F_\text{T}} \frac{\partial^{2}y}{\partial t^{2}} & =   \frac{\partial^{2}x}{\partial x^{2}} &  & \boxed{\frac{\partial^{2}y}{\partial x^{2}} = \frac{1}{v^{2}}\ddot{y}} \\
 \implies \frac{\mu}{F_{T}} & = \frac{1}{v^{2}} \\
 v & = \sqrt{ \frac{F_\text{T}}{\mu}} 
 \end{align}
@@ -86,7 +86,7 @@ $$
 \begin{align}
 \Delta K  & = \frac{1}{2}mv_\text{y}^{2} & m & =\mu\Delta x \\
 \Delta K & = \frac{1}{2}\mu\Delta xv_\text{y}^{2} & v_\text{y}  & =\dot{y} =-A\omega \cos(kx-\omega t) \\
-\Delta K & = \frac{1}{2}\mu \Delta x(-A\omega \cos(kx-\omega t))^{2}  & \Delta x & \to dx \implies \Delta x \to dk\\
+\Delta K & = \frac{1}{2}\mu \Delta x(-A\omega \cos(kx-\omega t))^{2}  & \Delta x & \to dx \implies \Delta K \to dK\\
 dK& =\frac{1}{2}\mu dxA^{2}\omega^{2}\cos ^{2}(kx-\omega t)  \\
 
 \end{align}
@@ -96,8 +96,8 @@ $$
 \begin{align}
 \int_{0}^{k_{\lambda}} dK  & =\int_{0}^{\lambda}\frac{1}{2}\mu A^{2}\omega^{2}\cos ^{2}(kx)\,dx \\
 K_{\lambda} & = \frac{1}{2}\mu A^{2}\omega^{2}\int_{0}^{\lambda}\cos ^{2}(kx)dx \\
- & =\frac{1}{2}\mu A^{2}\omega^{2}\left[ \frac{1}{2}x + \frac{1}{4k}\sin ^{2}(2kx) \right]_{0}^{\lambda} \\
- & =\frac{1}{2}\mu A^{2}\omega^{2}\left[ \frac{1}{2}\lambda + \cancel{ \frac{1}{4k}\sin ^{2}(2k\lambda) - \frac{1}{4k}\sin ^{2}(0) } \right] \\
+ & =\frac{1}{2}\mu A^{2}\omega^{2}\left[ \frac{1}{2}x + \frac{1}{4k}\sin(2kx) \right]_{0}^{\lambda} \\
+ & =\frac{1}{2}\mu A^{2}\omega^{2}\left[ \frac{1}{2}\lambda + \cancel{ \frac{1}{4k}\sin(2k\lambda) - \frac{1}{4k}\sin(0) } \right] \\
  K_{\lambda}& = \frac{1}{4}\mu A^{2}\omega^{2}\lambda
 \end{align}
 $$
