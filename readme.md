@@ -1,4 +1,5 @@
 
+
 # Lagrange's Archives of the program that claims your soul™
 ---
 Hello! This GitHub repository serves as my online drive for my Engineering Science notes at University of Toronto. I do not give a guarantee for the quality of these notes, as these were predominantly for my own use. As of time of writing, I currently do not have any plans to make a finalized "revised" note set for use, however that might change in the future when I finally get some free time to think about it. 
@@ -29,5 +30,10 @@ As of time of writing (2026-11-19), I have **not** included some of the related 
 * **The note hub pages use the dataview plugin** (for it's querying). Please install it, or convert it into Obsidian's own query format. honestly choose your poison. 
 * I highly recommend using the [obsidian-git](https://community.obsidian.md/plugins/obsidian-git) plugin for integrating git version control into your note-spaces, as well as syncing things up with this one. It's kind of a pain to set up for the first time if you aren't used to git, though to be fair. you're here. so you should know what you're doing. 
 
+### Anki Integration
+> As of time of writing this (11-29), this repository does NOT yet have full Anki Card Support. 
+
+* I am currently in the progress of writing Anki Cards for ALL of the relevant notes within this note space. This should work with the [Flashcards](https://community.obsidian.md/plugins/flashcards-obsidian) Obsidian Plugin, with integration with Anki. 
+* I recommend having the Relevant Note Folders be your Anki folders.
 ### General
-* You *could* write out edits and statements in a PR, and I *could* look at editing them, though this is mainly for my personal use, so please do not expect rapid edits. 
+* You *could* write out edits and statements in a PR, and I *could* look at editing them, though this is mainly for my personal use, so please do not expect rapid edits.
