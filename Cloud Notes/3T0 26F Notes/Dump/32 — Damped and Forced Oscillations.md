@@ -1,11 +1,11 @@
 ---
-updated_at: 2026-11-30T16:31:02.587-05:00
-edited_seconds: 1140
+updated_at: 2026-11-30T16:44:50.832-05:00
+edited_seconds: 1250
 course: PHY180H1
 tags:
   - PHY180H1
 "Lecture #": 32
-Lecture Date: 2026-11-23
+Lecture Date: 2026-11-30
 Week:
 ---
 Hub: [[PHY180 Hub]]
@@ -43,9 +43,59 @@ m\ddot{x} + b\dot{x} + kx & = 0
 $$
 This is the core differential equation for Dampened Oscillation. We can see the solutions within the Pre-Lecture notes if required. 
 ### Damping Cases
+Recall our solution of $\omega$ in our expression above from our derivation in the Pre-Lecture Notes: 
+$$
+\omega = \sqrt{ \frac{k}{m} - \left( \frac{b}{2m} \right)^{2} }
+$$
+
 1. (Underdamped) If $b<\sqrt{ 4mk }$, then $\omega$ is a real value, and thus the amplitude decays exponentially as the mass oscillates with an angular frequency $\omega$
+In this case, we have the Envelope Function being our Exponential: 
+$$
+A_{0}e^{\frac{-b}{2m}t}
+$$
+Where $A_{0}$ represents the initial amplitude of our system. 
+
 2. (Critically Damped) $b=\sqrt{ 4mk }$, then $\omega=0$, then our function simply decays towards the equilibrium value
-3. (Overdamped)m $b>\sqrt{ 4mk }$, then $\omega$ is imaginary, and position tends towards equilibrium, but takes a longer time to get there. 
+3. (Overdamped) $b>\sqrt{ 4mk }$, then $\omega$ is imaginary, and position tends towards equilibrium, but takes a longer time to get there. 
+
+## Resonance & Driven Vibration (LEC) 
+Recall from Undampened SHM that: 
+$$
+\omega = \sqrt{ \frac{k}{m} }
+$$
+And that frequency is given by: 
+$$
+f = \frac{\omega}{2\pi}
+$$
+Then: 
+$$
+f_{0} = \frac{1}{2\pi}\sqrt{ \frac{k}{m} }
+$$
+Consider that if there exists a periodic external force being applied onto a system with it's own driving frequency, $f_{ext}$. We note that the amplitude of oscillations is generally not every high if $f_{ext}$ differs much from $f_{0}$, then there exists minimal effect.
+
+Conversely, if $f_\text{ext}$ is close to $f_{0}$, then the amplitude of the oscillatory motion rises dramatically. 
+### Example
+For some bridge of the following properties: 
+$$
+k = 10^{8} \frac{N}{m}\\
+m=  1000\times 10^{3} kg
+$$
+Thus it's natural frequency is given by the following
+$$
+f_{0} = \frac{1}{2\pi}\sqrt{ \frac{k}{m} } = \frac{1}{2\pi}\sqrt{ \frac{10^{8}}{1000\times  10^{3}} } = \frac{10}{2\pi} \approx 1.59 \text{hz}
+$$
+As such, the frequency that would put this bridge in the most danger of resonance would be $\approx{1}.59\text{hz}$. Consider now that energy is imparted onto a bridge as $100kW$, then in terms of how long until the amplitude is in terms of $0.5m$, then: 
+
+$$
+\begin{align}
+E=\frac{1}{2}kA^{2} \\
+t=\frac{E}{P} & =\frac{0.5kA^{2}}{P} \\
+t & = \frac{0.5*10^{8}*0.5^{2}}{100\times 10^{3}} \approx 125s
+\end{align}
+$$
+
+
+
 
 ---
 # Pre-Lecture Notes

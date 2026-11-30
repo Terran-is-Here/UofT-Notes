@@ -1,6 +1,6 @@
 ---
-updated_at: 2026-11-29T15:55:43.889-05:00
-edited_seconds: 810
+updated_at: 2026-11-30T16:45:32.652-05:00
+edited_seconds: 830
 course: PHY180H1
 tags:
   - PHY180H1
@@ -16,6 +16,13 @@ Next: [[34 — Energy and Power of a Wave, Wave Interference]]
 > [[12.1 — Multivariable Calculus (PHY180)]] (Partial Derivatives)
 --- 
 # Lecture Notes
+## Introduction
+> [!caution] Note
+> This section was written during the 11-30 lecture, but the majority of the rest of this lecture notes section has been written on the actually desired lecture date. 
+
+
+Waves carry energy from place to place through a medium (a medium can be modelled as a finite amount of simple harmonic oscillators connected to each other). 
+
 
 ---
 # Pre-Lecture Notes
