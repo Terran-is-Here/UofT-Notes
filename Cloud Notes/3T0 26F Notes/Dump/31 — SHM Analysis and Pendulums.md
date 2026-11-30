@@ -1,6 +1,6 @@
 ---
-updated_at: 2026-11-30T13:55:49.191-05:00
-edited_seconds: 1010
+updated_at: 2026-11-30T16:17:52.690-05:00
+edited_seconds: 1040
 course: PHY180H1
 tags:
   - PHY180H1
@@ -131,7 +131,11 @@ T_{ans} & = \pi \sqrt{ \frac{L}{g} } \\
  & = \pi \sqrt{ \frac{30}{9.8} } \approx 5.5\text{s}
 \end{align}
 $$
+## Other Pendulums
+> [!caution] Note
+> This section was written on 11-30. 
 
+See derivations in [[#Physical Pendulums]] and [[#Torsional Pendulums]] pertaining to these sections. 
 
 
 ---

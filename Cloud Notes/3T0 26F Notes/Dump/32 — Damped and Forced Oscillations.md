@@ -1,6 +1,6 @@
 ---
-updated_at: 2026-11-29T14:31:49.767-05:00
-edited_seconds: 1050
+updated_at: 2026-11-30T16:31:02.587-05:00
+edited_seconds: 1140
 course: PHY180H1
 tags:
   - PHY180H1
@@ -15,6 +15,37 @@ Next: [[33 — Travelling and Transverse Waves]]
 > 15.5, 15.6 of University Physics
 --- 
 # Lecture Notes
+## Issues with SHM (LEC) 
+Recall that, for the following differential expression: 
+$$
+\ddot{x} = -Cx
+$$
+If $x$ is some term of cosine, we assume that this continues endlessly. Note that in real life, the **amplitude** decreases with time, but the frequency remains constant. To lower the amplitude as a function of time, we introduce the concept known as Damping. 
+
+## Damping (LEC) 
+For instance, a source of damping could be Stokes' Law: 
+
+$$
+F_{s} = 6\pi r\eta v 
+$$
+Where we set $b=6\pi r\eta$, then this becomes: 
+$$
+F_{s} = bv = b\dot{x}
+$$
+In general, a damping force is a force where the magnitude of the force is proportional to the velocity, that is then our net force equation as: 
+
+$$
+\begin{align}
+F_{net}  & = ma = -kx - bv \\
+m\ddot{x} & = -kx-b\dot{x} \\
+m\ddot{x} + b\dot{x} + kx & = 0
+\end{align}
+$$
+This is the core differential equation for Dampened Oscillation. We can see the solutions within the Pre-Lecture notes if required. 
+### Damping Cases
+1. (Underdamped) If $b<\sqrt{ 4mk }$, then $\omega$ is a real value, and thus the amplitude decays exponentially as the mass oscillates with an angular frequency $\omega$
+2. (Critically Damped) $b=\sqrt{ 4mk }$, then $\omega=0$, then our function simply decays towards the equilibrium value
+3. (Overdamped)m $b>\sqrt{ 4mk }$, then $\omega$ is imaginary, and position tends towards equilibrium, but takes a longer time to get there. 
 
 ---
 # Pre-Lecture Notes
@@ -37,6 +68,9 @@ Or:
 $$
 m\frac{d^{2}x}{dt^{2}} + b \frac{dx}{dt} + kx = 0
 $$
+> [!ila] $b$
+> For $b$ this arises from our velocity force. If we set this equal to 
+
 Where the solution to this differential is given by the following: 
 $$
 x = A_{0}e^{-\frac{b}{2m}t}\cos(\omega t+\phi)
