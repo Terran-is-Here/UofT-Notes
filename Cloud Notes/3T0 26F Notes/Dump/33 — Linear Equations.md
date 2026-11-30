@@ -1,6 +1,6 @@
 ---
-updated_at: 2026-11-27T13:55:00.610-05:00
-edited_seconds: 1150
+updated_at: 2026-11-30T11:24:45.508-05:00
+edited_seconds: 1390
 course: ESC194H1
 tags:
   - ESC194H1
@@ -8,6 +8,7 @@ tags:
 Lecture Date: 2026-11-30
 Week:
 Created: November 22nd 2026, 11:55:55 am
+cards-deck: 26F::ESC194
 ---
 Hub: [[ESC194 Hub]]
 Previous: [[32 — Exponential Growth, Decay and Population Growth]]
@@ -74,7 +75,7 @@ y' + 2y = 4
 $$
 Finding our integrating factor: 
 $$
-H(x) \int2x \,dx = 2x \implies \text{IF} = e^{2x}
+H(x) \int2 \,dx = 2x \implies \text{IF} = e^{2x}
 $$
 Then: 
 $$
@@ -142,6 +143,94 @@ P(t=0)  & = P_{0}  \\
 P  & = \frac{M}{1 + Ae^{-kt}}, A=  \frac{M-P_{0}}{P_{0}}
 \end{align}
 $$
+## Continuing 
+> [!caution] Note
+> This section of the note was written on 11-30. 
+
+Recall that previously, we have been looking at Linear First Order Differentials of the following :
+$$
+y' + p(x)y = q(x)
+$$
+Where: 
+$$
+y = e^{\int p(x)\,dx}\left[ \int e^{\int p(x)\,dx}q(x)\,dx + C \right]
+$$
+Where $e^{\int p(x)],dx}$ is our integrating factor, often notated as $H(x)= \int p(x)\,dx$ implies $e^{H(x)}$ is our integration factor. As such, we will now continue to take up more examples: 
+
+### Circuit Analysis 
+Consider a circuit with a power supply, a resistor, and a capacitor (as well as a switch). 
+
+Recall that the voltage drop is in terms of the charge over the capacitance of the capacitor: 
+$$
+V_\text{cap} = \frac{Q}{C}
+$$
+And for a Resistor: 
+$$
+V_\text{resistor} = IR
+$$
+As such, Kirkoff's Law relies that: 
+$$
+E(t) = \frac{Q}{C} + IR 
+$$
+Recall however that: 
+$$
+I = \frac{dQ}{dt}
+$$
+Then we can express it as the following function: 
+$$
+E(t)  =\frac{Q}{C} + R \frac{dQ}{dt}
+$$
+Thus, rearranging, we find that: 
+$$
+\frac{E(t)}{Q} = \frac{Q}{CR} + \frac{dQ}{dt}
+$$
+Thus: 
+$$
+\begin{align}
+p(t) = \frac{1}{RC} \\
+q(t) = \frac{E(t)}{R}
+\end{align}
+$$
+Finding our integrating factor: 
+$$
+H(t) = \int \frac{1}{RC}dt = \frac{t}{RC} \implies \text{IF} = e^{\frac{t}{RC}}
+$$
+Thus: 
+$$
+\begin{align}
+\int\frac{d}{dt}(e^{t/RC}Q)  & = \int\frac{e^{t/RC}E(t)}{R}\,dt \\
+Q &  = e^{-(t/RC)}\left[ \int \frac{e^{t/RC}E(t)}{R}\,dt +A\right]
+\end{align}
+$$
+A simple case, let $E(t) = E = \text{some constant}$, then: 
+$$
+\begin{align}
+Q  & = e^{-(t/RC)} \left[ \int  \frac{e^{t/RC}E}{R}\,dt + A\right] \\
+ & = e^{-(t/RC)}\left[ \frac{E}{\cancel{ R }}(\cancel{ R }Ce^{t/RC}) + A \right] \\
+Q(t) & =EC + \frac{A}{e^{t/RC}}
+\end{align}
+$$
+
+A more complex case, if $Q=0, t=0$, then we find that $A=-EC$, thus: 
+$$
+Q(t) = EC - \frac{EC}{e^{t/RC}} = EC\left( 1- \frac{1}{e^{t/RC}} \right)
+$$
+
+Consider now the following case: 
+$$
+E(t) = \alpha \sin(\beta t)
+$$
+Where we have an Oscillating , then: 
+$$
+\begin{align}
+Q(t)  & = e^{-(t/RC)}\left[ \int \frac{e^{t/RC}\alpha \sin(\beta t)}{R}\,dt\right] +A e^{-(t/RC)} \\
+\vdots & \text{ Requires integration by parts...} \\
+ & \to \int e^{\alpha u}\sin\beta u \,du  = \frac{e^{au}}{(a^{2}+b^{2})}(a\sin bu - b\cos bu) +C \\
+ & Q =\frac{\frac{\alpha}{R}}{\left( \frac{1}{RC} \right)^{2} + \beta^{2}}\left( -\frac{1}{RC} \right)
+
+\end{align}
+$$
+
 
 ---
 # Pre-Lecture Notes
