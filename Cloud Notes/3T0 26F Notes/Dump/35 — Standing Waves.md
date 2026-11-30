@@ -1,6 +1,6 @@
 ---
-updated_at: 2026-11-29T17:02:53.397-05:00
-edited_seconds: 100
+updated_at: 2026-11-29T19:54:33.476-05:00
+edited_seconds: 140
 course: PHY180H1
 tags:
   - PHY180H1
@@ -19,3 +19,10 @@ Next: N/A (ITS THE LAST NOTE HOLY SHIT)
 
 ---
 # Pre-Lecture Notes
+## Resonance
+Recall that so far, we've been discussing travelling waves using the Linear Wave Equation: 
+$$
+\frac{\partial^{2}y(x,t)}{\partial x^{2}} = \frac{1}{v^{2}}\ddot{y} \lor \frac{\partial^{2}y(x,t)}{\partial x^{2}} = \frac{1}{v^{2}} \frac{\partial^{2}y(x,t)}{\partial t^{2}}
+$$
+And we have now discussed the concept of Superposition, where we state that a combination of solutions to a linear wave equation is itself, another solution to the Linear Wave Equation. 
+

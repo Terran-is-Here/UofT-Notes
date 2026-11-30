@@ -1,6 +1,6 @@
 ---
-updated_at: 2026-11-29T18:20:12.061-05:00
-edited_seconds: 960
+updated_at: 2026-11-29T19:50:47.570-05:00
+edited_seconds: 1000
 course: PHY180H1
 tags:
   - PHY180H1
@@ -111,10 +111,10 @@ $$
 \Delta U & = \frac{1}{2}k_{s}y^{2} \\
  & =\frac{1}{2}\Delta m\omega^{2}y^{2} \\
  \Delta U& =\frac{1}{2}\mu\Delta x\omega^{2}y^{2} \\
- \Delta U & = \frac{1}{2}\mu \omega^{2}A^{2}\sin ^{2}(kx)\Delta x & \Delta x \to dx & \implies \Delta U \to dU \\
+ \Delta U & = \frac{1}{2}\mu \omega^{2}A^{2}\sin ^{2}(kx)\Delta x &  & \Delta x \to dx  \implies \Delta U \to dU \\
  dU & = \frac{1}{2}\mu \omega^{2}A^{2}\sin ^{2}(kx)dx \\
  \int_{0}^{U_{\lambda}} dU & = \int_{0}^{\lambda} \frac{1}{2}\mu \omega^{2}A^{2}\sin ^{2}(kx)\,dx \\
- U_{\lambda} & = \frac{1}{2}\mu \omega^{2}A^{2}\int_{0}^{\lambda}\sin ^{2}(kx)\,dx \\
+ U_{\lambda} & = \frac{1}{2}\mu \omega^{2}A^{2}\int_{0}^{\lambda}\sin ^{2}(kx)\,dx  & \\
   & =\frac{1}{2}\mu \omega^{2}A^{2}\left[ \frac{1}{2}\lambda \right] = \frac{1}{4}\mu A^{2}\omega^{2}\lambda
 \end{align}
 $$
