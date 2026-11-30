@@ -1,6 +1,6 @@
 ---
-updated_at: 2026-11-30T11:43:39.854-05:00
-edited_seconds: 470
+updated_at: 2026-11-30T11:58:27.952-05:00
+edited_seconds: 670
 course: ESC194H1
 tags:
   - ESC194H1
@@ -134,7 +134,104 @@ $$
 z = a+bi, w = c+di
 \end{align}
 $$
-We notate the following operations
+We notate the following operations: 
+$$
+\begin{align}
+z + w  & = (a+c) + (b+d)i & \text{add real \& imaginary} \\
+z - w & = (a-c) + (b-d)i
+\end{align}
+$$
+Since $\mathbb{R} \subset \mathbb{C}$, $\mathbb{C}$ follows the same properties that we have in the [[02 — The Real Number System]] in terms of fundamental properties: 
+$$
+\begin{align}
+z + w  & = w + z \\
+(z_{1} + z_{2}) + z_3  & = z_{1} + (z_{2} +z_{3})
+\end{align}
+$$
+Our Triangle Inequality also pops up: 
+$$
+|z_{1} \pm z_{2}| \leq \left| z_{1}\right| + \left|  z_{2}\right|
+$$
+We also notate that Conjugates also follow the properties above: 
+$$
+\overline{z + w} = \bar{z} + \bar{w}
+$$
+> For instance: 
+
+$$
+\begin{align}
+(2+3i) + (4-5i)  & = 6-2i \\
+\overline{(2+3i)} + \overline{(4-5i)}  & =(2-3i) +(4+5i) = 6+2i = \overline{(6-2i)}
+\end{align}
+$$
+### Products & Multiplication
+The product of two complex numbers can be expressed as the following: 
+$$
+(a +bi)(c+di) = (ac-bd) - i(ad+bc)$$
+This is simply binomial multiplication as previously, although you just need to be careful in terms of the $i^{2} = -1$ property showing up as per usual. 
+
+Note however that if we multiply a complex number with it's conjugate: 
+$$
+\begin{align}
+(a+bi)(a-bi)  & = a^{2} + iab - iab - i^{2}b^{2} \\
+ & =a^{2} + b^{2} = |z|^{2}
+\end{align}
+$$
+Or in other words, we get the Modulus squared of a complex number, if we multiply it with it's conjugate. We also note that this operation also follows our fundamental rules from earlier: 
+
+$$
+\begin{align}
+z_{1}z_{2}  & = z_{2}z_{1} \\
+(z_{1}z_{2})z_{3} & = z_{1}(z_{2}z_{3}) \\
+z_{1}(z_{2}+z_{3}) & = z_{1}z_{2} + z_{1}z_{3}
+\end{align}
+$$
+We also have that: 
+$$
+\overline{z_{1}z_{2}} = \bar{z_{1}}\bar{z_{2}}
+$$
+The one above can be seen as the following: 
+
+$$
+\begin{align}
+\overline{(a+ib)(c+id)} & = \overline{(a+ib)} \overline{(c+id)} \\
+\overline{(ac-bd) + i(ad+bc)}  & =  (a-ib)(c-id)\\
+(ac-bd) - i(ad+bc) & =(ac-bd) - i(ad+bc)
+\end{align}
+$$
+#### Extending to Polar
+If we extend this to our polar numbers, we find that: 
+
+$$
+\begin{align}
+z_{1}  & = r_{1}(\cos\theta + i\sin\theta) \\
+r_{2} & = r_{2}(\cos \phi + i\sin \phi)
+\end{align}
+$$
+Where: 
+$$
+\begin{align}
+r_{1}  & = \left| z_{1}\right| & \theta & =  \text{arg}(z_{1}) \\
+r_{2} & = \left| z_{2}\right| & \phi & = \text{arg}(z_{2})
+\end{align}
+$$
+Then: 
+$$
+\begin{align}
+z_{1}z_{2}  & = r_{1}r_{2} (\cos\theta + i\sin\theta)(\cos \phi + i\sin \phi) \\
+ & =r_{1}r_{2}[(\cos\theta \cos \phi - \sin\theta \sin \phi) + i(\sin\theta \cos \phi + \cos\theta \sin \phi)] \\
+ & =r_{1}r_{2}[\cos(\theta + \phi) + i\sin(\theta+\phi)]
+\end{align}
+$$
+Then: 
+$$
+\begin{align}
+\text{arg}(z_{1}z_{2})  & = \text{arg}(z_{1}) + \text{arg}(z_{2}) \implies \text{arg}(z_{1}z_{2}) = \theta + \phi
+\end{align}
+$$
+Note that this takes a similar form to how we defined our Logarithmic functions, where a function of a product can be broken up as the sum of the functions. 
+
+
 
 
 ---
