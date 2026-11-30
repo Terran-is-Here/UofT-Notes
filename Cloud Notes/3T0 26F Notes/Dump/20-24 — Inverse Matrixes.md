@@ -1,6 +1,6 @@
 ---
-updated_at: 2026-11-30T12:25:06.940-05:00
-edited_seconds: 350
+updated_at: 2026-11-30T12:45:47.035-05:00
+edited_seconds: 710
 course: ESC103H1
 tags:
   - ESC103H1
@@ -113,5 +113,81 @@ A\vec{x}  & = \vec{b} \\
 $$
 That is: 
 $$
-\vec{x} :>
+\begin{align}
+\vec{x}  & \underset{A}{\mapsto}\vec{B} \\
+\vec{B} & \underset{A^{-1}}{\mapsto}\vec{x}
+\end{align}
+$$
+
+Note that not all square matrices are invertible, $A$ is invertible if: 
+1. $A$ must be in some $(n\times n)$ form of matrix. 
+2. $A$ **must** be injective: 
+   $T(x) = A\vec{x}$ must be injective ( that is, $A\vec{x}=\vec{b}$ has at most, one solution)
+   Or in other words, all columns of $A$ are linearly independent. 
+   That is, $\text{rank}(A) = n$ for some $n\times n$ matrix, and by extension, $\text{nullity}(A) =0 \implies \text{nullity}(A) = \vec{0}$. 
+   As such, there are also no free variables present within our expression (that is, the associated GE-matrix is simply $I$). 
+3. $A$ **must be** Surjective: 
+   $A\vec{x} = \vec{b}$ is always consistent. 
+   $A$'s column space is all of $\mathbb{R}^{n}$, that is $\text{rank}(A)=n$ as per above. 
+   No $0$ rows in the RREF of $A$. 
+
+Combining (2) and (3) together, then we find that, for some invertible matrix, the RREF has the following properties: 
+1. Every Column has a leading one. 
+2. No zero rows exist. 
+
+As such, we find that: 
+> The RREF of an invertible Matrix $A$ is the Identity Matrix. 
+## Inverse Matrix Properties
+If a matrix $A$ is invertible then: 
+* $A$ must only have **one** inverse (or in other words, the inverse is unique). That is:
+  If $B,C$ are inverses of $A$, then $BA = I, AC = I$. As such: 
+  $$(BA)C = B(AC) \\ IC = IB \implies C=B$$
+* The inverse of $AB$ is $B^{-1}A^{-1}$. 
+
+Note that if we want to multiply this to obtain the Identity Matrix, then: 
+$$
+\begin{align}
+(??)B^{-1}A^{-1}  & =(??) I &(??) = (AB) \\
+(AB)B^{-1}A^{-1} & =ABI  \\
+A(\cancel{ BB^{-1} })A^{-1} & = AB \\
+AA^{-1} & = AB \\
+I  & = AB \\
+\implies (AB)^{-1} & = B^{-1}B^{-1}
+\end{align}
+$$
+* Elementary Matrices are **invertible**. 
+
+For instance, consider the following: 
+$$
+E = \begin{bmatrix}
+1 & 0 & 0 \\
+-5 & 1 & 0 \\
+0 & 0 & 1
+\end{bmatrix} \to r_{2}: r_{2}-5r_{1}
+$$
+Recall from [[12 — Elementary Row Operations]] that these indicate row operations, as such: to reverse this, we add $5r_{1}$ to $r_{2}$, that is: 
+$$
+E^{-1} = \begin{bmatrix}
+1 & 0 & 0 \\
+5 & 1 & 0 \\
+0 & 0 & 1
+\end{bmatrix}
+$$
+To show that they are inverses, then: 
+$$
+\begin{align}
+\begin{bmatrix}
+1 & 0 & 0 \\
+-5 & 1 & 0 \\
+0 & 0 & 1
+\end{bmatrix} \begin{bmatrix}
+1 & 0 & 0  \\
+5 & 1 & 0  \\
+0 & 0 & 1
+\end{bmatrix} = \begin{bmatrix}
+1 & 0 & 0 \\
+-5 +5=0 & 1 & 0 \\
+0 & 0 & 1
+\end{bmatrix}
+\end{align}
 $$
