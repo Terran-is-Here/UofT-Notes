@@ -1,6 +1,6 @@
 ---
-updated_at: 2026-11-30T12:45:47.035-05:00
-edited_seconds: 710
+updated_at: 2026-11-30T12:46:47.127-05:00
+edited_seconds: 720
 course: ESC103H1
 tags:
   - ESC103H1
@@ -188,6 +188,11 @@ $$
 1 & 0 & 0 \\
 -5 +5=0 & 1 & 0 \\
 0 & 0 & 1
+\end{bmatrix} = \begin{bmatrix}
+1 & 0 & 0 \\
+0 & 1 & 0 \\
+0 & 0 & 1
 \end{bmatrix}
 \end{align}
 $$
+
