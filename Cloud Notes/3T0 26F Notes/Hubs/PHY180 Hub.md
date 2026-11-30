@@ -1,7 +1,7 @@
 ---
 course: PHY180H1
-updated_at: 2026-11-29T15:57:29.533-05:00
-edited_seconds: 30
+updated_at: 2026-11-30T14:20:07.767-05:00
+edited_seconds: 40
 ---
 # Classical Mechanics Hub 
 "Everything in physics that isn't Quantum nor Chemistry".
