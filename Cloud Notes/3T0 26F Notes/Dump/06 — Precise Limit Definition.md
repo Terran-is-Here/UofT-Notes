@@ -1,6 +1,6 @@
 ---
-updated_at: 2026-10-13T09:45:04.776-04:00
-edited_seconds: 1990
+updated_at: 2026-11-30T17:51:13.784-05:00
+edited_seconds: 2040
 course: ESC194H1
 tags:
   - ESC194H1
@@ -8,7 +8,7 @@ tags:
 Lecture Date: 2026-09-21
 Week: 3
 created:
-Created:  September 14th 2026, 9:42:17 pm
+Created: September 14th 2026, 9:42:17 pm
 ---
 Hub: [[ESC194 Hub]]
 Previous: [[05 — The Limit of a Function]]
@@ -462,4 +462,13 @@ We also seek to define the concept of *infinite limits* rigorously within our fu
 
 Note that for one-sided limits, the bounds of $\delta$'s inequality change, while the term for the respective $y$ term (i.e, the one including $N \text{ or }M$) remains the same. We can combine these inequalities at will to describe the type of behavior we want to describe. 
 
+---
+# Anki Cards
+
+What is the $\epsilon-\delta$ definition for a *finite* limit?::$$\lim_{ x \to a } f(x) = L\\\implies \forall\epsilon>0,\exists\delta>0\text{s.t.}\\0<|x-a|<\epsilon \implies |f(x)-L|<\epsilon$$
+How do we show that a limit *doesn't* exist?::Show that there exists choices of $\epsilon$ where the limit does not exist. 
+
+What is the $\epsilon-\delta$ definition for a limit to positive infinity?::$$\lim_{ x \to c } f(x) = \infty\\\implies \forall N, \exists\delta>0\text{s.t. }\\0<|x-a|<\delta \implies f(x)>N$$
+
+What is the $\epsilon-\delta$ definition for a limit to negative infinity?::$$\lim_{ x \to c } f(x) = \infty\\\implies \forall N, \exists\delta>0\text{s.t. }\\0<|x-a|<\delta \implies f(x)>N$$
 

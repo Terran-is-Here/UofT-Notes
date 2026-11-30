@@ -1,6 +1,6 @@
 ---
-updated_at: 2026-11-30T17:30:58.307-05:00
-edited_seconds: 4270
+updated_at: 2026-11-30T17:41:54.197-05:00
+edited_seconds: 4400
 course: ESC194H1
 tags:
   - ESC194H1
@@ -8,6 +8,20 @@ tags:
 Date: 2026-09-10
 Week: 1
 Created: September 8th 2026, 6:35:37 pm
+flashcards:
+  q-3taa:
+    nid: 1796078122183
+    hash: m3m2ak3c
+    sync: tpmj85ki
+  q-3i78:
+    nid: 1796078122237
+    hash: 9dxd9dfj
+    sync: ixmywzi2
+  q-naei:
+    nid: 1796078122291
+    hash: vn64riwa
+    sync: dhgimb2u
+cards-deck: 26F::ESC194
 ---
 To Hub: [[ESC194 Hub]]
 Previous: [[01 — Introduction — Tangent and Velocity]]
@@ -123,7 +137,7 @@ There exists 3 main Order Axioms within $\mathbb{R}$. For the sake of brevity, a
 > **Trichotomy Law** - $a\neq b$: 
 >
 > $$a<b \text{ or } b < a$$
- 
+>
 > only **one** of these can be true at any given time. (That being that it is *equal to*, *less than*, or *greater than*)
 
 > [!axiom] Axiom O.2
@@ -166,7 +180,7 @@ Template:
 > [!note] Corollary 1.1
 >
 > $$a \leq b \iff b-a \geq 0$$
- 
+>
 > Hint: Directionality. 
 > > [!axiom]- Proof
 > > Using definition O.3, reverse the direction: 
@@ -178,6 +192,7 @@ Template:
 > > $$b+(-a) \geq a + (-a)$$
 > >
 > > $$b-a \geq 0$$
+
  Q.E.D
 
 > [!theorem] Corollary 1.2 
@@ -322,6 +337,7 @@ Template:
 > > For negative numbers; we can use Theorem 1.2. to show that this is also true: 
 > >
 > > $$x < 0; -x > 0; (-x)^2 \geq 0 \to (-x)(-x) \geq 0 \to x^2 \geq 0$$
+
 . 
 
 
@@ -401,6 +417,7 @@ Template:
 > > >
 > > > $$x>v \to v < x \to\text{via O.2 }\to u < x \to 0<x-u \implies (x-u) \text{ is +'ve}$$
 >
+>
 > 
 > > [!axiom]- Statement 2 Proof 
 > >
@@ -428,11 +445,12 @@ Template:
 >
 > $$\sqrt{ ab } = \frac{a+b}{2}\iff a=b$$
 > >
+> >
 > > [!axiom]- Proof
 > > For the proof of this; we shall derive it. Since $a,b\geq 0$; then the following is also true (derived from Corollary 1.8): 
 > >
 > > $$(a-b)^2\geq 0$$
- 
+> >
 > > Expand and collect like terms as per Theorem 1.2 : 
 > >
 > > $$a^2 - 2ab + b^2 \geq 0$$
@@ -679,4 +697,11 @@ Now, retake Axiom 9 / CORA; then we notice that since $\sqrt{ 2 }\not\in \text{ 
 # Anki Cards
 (putting these here since because people can't be bothered )
 
-What does the triangle inequality imply?
+What does the triangle inequality imply? {1:$|a+b| \leq |a| +|b|$}. 
+^q-3taa
+
+What is the Completeness of the Reals Axiom imply? {1:Every non-empty set of Real Numbers which has an upper bound, must have a least upper bound.} Note as well that CORA alone {1: does not imply the existence of a maximum.}  
+^q-3i78
+
+What does Trichotomy imply? {1:If $a\neq b$, then $a<b \lor a>b$}. 
+^q-naei
