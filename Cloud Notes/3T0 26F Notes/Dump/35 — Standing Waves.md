@@ -1,6 +1,6 @@
 ---
-updated_at: 2026-11-29T21:14:49.343-05:00
-edited_seconds: 440
+updated_at: 2026-11-29T21:36:22.127-05:00
+edited_seconds: 500
 course: PHY180H1
 tags:
   - PHY180H1
@@ -83,3 +83,21 @@ Nodes are defined as where our function seemingly remains constant, whilst an an
 * Antinodes oscillate between $\pm 2A$, as $\cos(\omega t)$ oscillates between $\pm1$
 
 With all the following properties, noting that amplitude varies as a function of distance, whilst it's proportionally scaled by a factor of time, gives the appearance that this wave has no apparent movement in the $x$ direction, even if it is the superposition of two linear travelling waves. 
+
+## Harmonics
+Note that if we have a bound system on both ends, what we actually essentially have, if we applied some fundamental frequency, is a standing wave! 
+
+Recall from our previous note, that for a string bounded at both ends, and with a force of tension pulling it taut, we have the following term for the corresponding speed of waves: 
+
+$$
+v = \sqrt{ \frac{F_{T}}{\mu} }  \to v= \sqrt{ \frac{mg}{\mu} }
+$$
+Assume that $F_\text{T} = mg$ for some mass holding it taut. Consider now increasing the frequency until the first mode $n=1$ appears; where half a wavelength is formed. 
+
+In other words, what occurs is that two nodes are present within our equation. As such, for some length of rope $L$, $\frac{1}{2}\lambda = L$, or in other words, half a wavelength is fitted on $L$. 
+
+Increasing values of $n$ increase the amount of half-wavelengths that fit within this interval, where: 
+$$
+\lambda_{n} = \frac{2}{n}L
+$$
+For some object with length $L$ being subjected to an oscillating force. 
