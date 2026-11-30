@@ -1,6 +1,6 @@
 ---
-updated_at: 2026-11-29T21:36:22.127-05:00
-edited_seconds: 500
+updated_at: 2026-11-29T21:45:35.341-05:00
+edited_seconds: 530
 course: PHY180H1
 tags:
   - PHY180H1
@@ -100,4 +100,15 @@ Increasing values of $n$ increase the amount of half-wavelengths that fit within
 $$
 \lambda_{n} = \frac{2}{n}L
 $$
-For some object with length $L$ being subjected to an oscillating force. 
+For some object with length $L$ being subjected to an oscillating force. Recall that: 
+$$
+v = \lambda f = \frac{\lambda}{T}
+$$
+Thus: 
+$$
+\begin{align}
+\frac{2L}{n}f  & = v  \\
+f & =\frac{v}{2L}n = nf_{1}
+\end{align}
+$$
+Where in both of these cases, $n\in \{ 1,2,3,4\dots \}$
