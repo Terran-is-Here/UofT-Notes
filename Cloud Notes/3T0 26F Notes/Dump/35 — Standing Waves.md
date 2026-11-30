@@ -1,6 +1,6 @@
 ---
-updated_at: 2026-11-29T20:55:45.431-05:00
-edited_seconds: 280
+updated_at: 2026-11-29T21:14:49.343-05:00
+edited_seconds: 440
 course: PHY180H1
 tags:
   - PHY180H1
@@ -49,4 +49,37 @@ y_\text{R}(x,t)  & = y_{1}(x,t) + y_{2}(x,t) \\
 $$
 Noting that now, we essentially have a case in which, our values oscillate in terms of $t$, but the magnitude varies as a function of **position** $x$. Recall that $k=\frac{2\pi}{\lambda}$.
 
-Consider now that this function is maximized when 
+Consider now that this function is maximized when our functions are in phase, or in other words, when $\cos(\omega t)$ is maximized. IN this case, this is given when: 
+$$
+t = n \frac{T}{2}, n\in \mathbb{Z}
+$$
+When our waves are **out** of phase, this is when $\cos (\omega t)$ is minimized, or when: 
+$$
+t = \frac{n}{4}T, n\in \mathbb{Z}
+$$
+
+### Nodes and Antinodes
+Conversely, we find that another means in which we can minimize a value, is noting our sine term. 
+
+We have a **node**, where our sine function equals 0: 
+$$
+\begin{align}
+\sin(kx)  & =0  \\
+kx & = 0, \pi, 2\pi, 3\pi, \dots    & k=\frac{2\pi}{\lambda}\\
+\frac{2\pi}{\lambda}x & = 0,\pi,2\pi,3\boldsymbol{\pi}.. \\
+x & =0,\ \frac{\lambda}{2}, \lambda, \frac{3}{2}\lambda,\dots, \frac{n}{2} \lambda, n\in \mathbb{Z}
+\end{align}
+$$
+Conversely, we have an **antinode** where our sine function equals $1$: 
+$$
+\begin{align}
+\sin(kx) & = 1 \\
+kx & = \frac{\pi}{2}, \frac{3\pi}{2}, \frac{5\pi}{2},\dots \\
+\frac{2\pi}{\lambda}x & = \frac{\pi}{2}, \frac{3\pi}{2}, \frac{5\pi}{2}, \dots \\
+x & = \frac{\lambda}{4}, \frac{3}{4}\lambda, \frac{5}{4}\lambda,\dots, \frac{n}{4}\lambda, n\in \{ 1,3,5,\dots \}
+\end{align}
+$$
+Nodes are defined as where our function seemingly remains constant, whilst an antinode represents the standing waves oscillating part as we expect.
+* Antinodes oscillate between $\pm 2A$, as $\cos(\omega t)$ oscillates between $\pm1$
+
+With all the following properties, noting that amplitude varies as a function of distance, whilst it's proportionally scaled by a factor of time, gives the appearance that this wave has no apparent movement in the $x$ direction, even if it is the superposition of two linear travelling waves. 
