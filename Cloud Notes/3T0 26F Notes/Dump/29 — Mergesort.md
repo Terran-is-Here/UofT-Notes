@@ -1,6 +1,6 @@
 ---
-updated_at: 2026-11-25T17:13:59.010-05:00
-edited_seconds: 100
+updated_at: 2026-11-30T17:10:42.942-05:00
+edited_seconds: 110
 course: ESC180H1
 tags:
   - ESC180H1
@@ -10,9 +10,10 @@ Week:
 ---
 Hub: 
 Previous:  [[28 — Even More Recursion]]
-Next:
+Next: [[30 — ]]
 
 --- 
 # Lecture Notes
 
 ## Merging Sorted Lists
+This was kind of fucked, will write notes here later on in the future. 
