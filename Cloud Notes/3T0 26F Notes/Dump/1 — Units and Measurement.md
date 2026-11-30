@@ -1,13 +1,21 @@
 ---
-updated_at: 2026-11-05T09:40:43.569-05:00
-edited_seconds: 1350
+updated_at: 2026-11-30T00:15:29.467-05:00
+edited_seconds: 1490
 course: PHY180H1
 tags:
   - PHY180H1
 "Lecture #": 0
 Date': 2026-09-10
 custom-width: 30
-Created:  September 5th 2026, 10:36:01 pm
+Created: September 5th 2026, 10:36:01 pm
+cards-deck: 26F::PHY180
+flashcards:
+  q-wkcu:
+    hash: zi3kfvd8
+  q-4zng:
+    hash: ewc3iw6p
+  q-t23e:
+    hash: we8ixbn4
 ---
 Hub: [[PHY180 Hub]]
 Previous: N/A
@@ -167,7 +175,7 @@ $$\bar{x} = \frac{\sum^n_{i=1}x_{1}}{N} = \frac{x_{sum}}{N} = \frac{1}{N} * x_{s
 In general, you can describe the uncertainty of the sum as: 
 
 $$u_{sum} = \sqrt{ \sum^N_{i=1} u_{xi}^2  } = \sqrt{ Nu_{x}^2 } = \sqrt{ N } * u_{x}$$
- 
+
 And the mean can be appropriately scaled as dividing the above equation by $\frac{1}{N}$ as defined by our multiplication rules. 
 
 $$\bar{x} = \frac{x_{sum}}{N} \implies u_{\bar{x}} = \frac{\sqrt{ N }u_{x}}{N} = u_{\bar{x}} = \frac{u_{x}}{\sqrt{ N }}$$
@@ -179,3 +187,20 @@ For this course:
 3. The most precise uncertainty column should be the most precise column for the value 
 	1. e.g. uncertainty specified to 1/100ths, value should also be specified to 1/100ths appropriately. 
 	2. These can also be rounded to 1sf; though normally uncertainties are rounded to 2sfs. 
+---
+# Anki Notes 
+
+How do we propagate uncertainty for multiplication of two values? That is, if $z=ab$ ::$$\frac{u_{z}}{z}= \sqrt{ \left( \frac{u_{a}}{a} \right)^{2} + \left( \frac{u_b}{b} \right)^{2} }$$
+^q-wkcu
+
+^q-kcqc
+
+How do we propagate uncertainty for the addition of two values? That is, if $z=a+b,u_{z}=?$ ::$$u_z=\sqrt{ u_\text{a}^{2}+u_\text{b}^{2}}$$
+^q-4zng
+
+^q-jhss
+
+How do we propagate uncertainty when we raise a value by a certain power?, That is if $z=a^{n}$, $u_{z}=?$ ::$$\frac{u_\text{z}}{z} = n \frac{u_\text{a}}{a}$$
+^q-t23e
+ 
+^q-jb57

@@ -1,6 +1,6 @@
 ---
-updated_at: 2026-11-29T23:50:12.899-05:00
-edited_seconds: 90
+updated_at: 2026-11-29T23:58:04.668-05:00
+edited_seconds: 10
 course:
 tags:
 "Lecture #": 0
@@ -17,3 +17,6 @@ Next:
 
 ---
 # Pre-Lecture Notes
+
+---
+# Anki Cards
