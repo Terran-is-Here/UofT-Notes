@@ -10,12 +10,9 @@ custom-width: 30
 Created: September 5th 2026, 10:36:01 pm
 cards-deck: 26F::PHY180
 flashcards:
-  q-wkcu:
-    hash: zi3kfvd8
-  q-4zng:
-    hash: ewc3iw6p
-  q-t23e:
-    hash: we8ixbn4
+  q-wkcu: { nid: 1796077474917, hash: zi3kfvd8, sync: cyrad6u3 }
+  q-4zng: { nid: 1796077474973, hash: ewc3iw6p, sync: 7382jvv3 }
+  q-t23e: { nid: 1796077475048, hash: we8ixbn4, sync: uuassq8s }
 ---
 Hub: [[PHY180 Hub]]
 Previous: N/A

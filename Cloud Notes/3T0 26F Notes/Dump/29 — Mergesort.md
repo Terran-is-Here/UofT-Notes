@@ -1,6 +1,6 @@
 ---
-updated_at: 2026-11-30T17:10:42.942-05:00
-edited_seconds: 110
+updated_at: 2026-11-30T17:11:46.481-05:00
+edited_seconds: 120
 course: ESC180H1
 tags:
   - ESC180H1
@@ -10,7 +10,7 @@ Week:
 ---
 Hub: 
 Previous:  [[28 — Even More Recursion]]
-Next: [[30 — ]]
+Next: [[30 — Optional Topics]]
 
 --- 
 # Lecture Notes

@@ -1,13 +1,13 @@
 ---
-updated_at: 2026-09-14T11:05:16.847-04:00
-edited_seconds: 4250
+updated_at: 2026-11-30T17:30:58.307-05:00
+edited_seconds: 4270
 course: ESC194H1
 tags:
   - ESC194H1
 "Lecture #": 1
 Date: 2026-09-10
 Week: 1
-Created:  September 8th 2026, 6:35:37 pm
+Created: September 8th 2026, 6:35:37 pm
 ---
 To Hub: [[ESC194 Hub]]
 Previous: [[01 — Introduction — Tangent and Velocity]]
@@ -674,3 +674,9 @@ Since no rational $x$ can satisfy this condition; we can construct the following
 $$s = \{ x:x^2\geq 2, x\in\text{Rational Numbers} \}$$
 
 Now, retake Axiom 9 / CORA; then we notice that since $\sqrt{ 2 }\not\in \text{ Rational Numbers}$; then the set above does not have a Least Upper Bound. The set of Rational Numbers do not conform to our Axiom 9; thus requiring us to include the Irrational Numbers within $\mathbb{R}$. 
+
+---
+# Anki Cards
+(putting these here since because people can't be bothered )
+
+What does the triangle inequality imply?

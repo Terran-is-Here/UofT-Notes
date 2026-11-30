@@ -1,6 +1,6 @@
 ---
-updated_at: 2026-10-05T16:46:36.256-04:00
-edited_seconds: 1570
+updated_at: 2026-11-30T17:28:00.451-05:00
+edited_seconds: 1580
 course: PHY180H1
 tags:
   - PHY180H1
@@ -8,7 +8,7 @@ tags:
 "Lecture #": 11
 Lecture Date: 2026-10-02
 Week: 4
-Created:  September 23rd 2026, 10:02:18 pm
+Created: September 23rd 2026, 10:02:18 pm
 ---
 Hub: [[PHY180 Hub]]
 Previous: [[10 — Drag Force and Terminal Velocity]]
@@ -174,3 +174,5 @@ Pdt &= dW \\
 \int Pdt &= \int dW  \\ \\
 Pt&=W\end{align}$$
 That is to say, that if $P$ is constant, the net work is defined as the area under the Power curve with respects to time. 
+
+

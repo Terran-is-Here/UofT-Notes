@@ -1,9 +1,8 @@
 ---
-updated_at: 2026-11-22T18:11:25.799-05:00
-edited_seconds: 10
+updated_at: 2026-11-30T17:28:40.272-05:00
+edited_seconds: 20
 course: ESC194H1
 ---
-
 # Calculus 101 Hub 
 The Proof-Based Calculus Course™
 ### Materials 
