@@ -1,6 +1,6 @@
 ---
-updated_at: 2026-11-27T13:12:17.210-05:00
-edited_seconds: 820
+updated_at: 2026-11-30T14:09:57.934-05:00
+edited_seconds: 830
 course: PHY180H1
 tags:
   - PHY180H1
@@ -20,6 +20,7 @@ Next: [[31 — SHM Analysis and Pendulums]]
 
 --- 
 # Lecture Notes
+No new lecture notes were written for the duration of this note. (couldn't be bothered to, not really anything new) 
 
 ---
 # Pre-Lecture Notes
