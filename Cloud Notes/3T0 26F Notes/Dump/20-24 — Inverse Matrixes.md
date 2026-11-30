@@ -1,6 +1,6 @@
 ---
-updated_at: 2026-11-24T18:00:43.258-05:00
-edited_seconds: 290
+updated_at: 2026-11-30T12:25:06.940-05:00
+edited_seconds: 350
 course: ESC103H1
 tags:
   - ESC103H1
@@ -18,6 +18,7 @@ Next: Final Unit! No more note sets from here!
 
 --- 
 # Lecture Notes (20) 
+> Written on 11-23
 ## Linear Transformations / Linear Maps 
 A Linear Transformation is defined as the following: 
 
@@ -89,3 +90,28 @@ Note that we also have the additional requirement for a linear transformation to
    For some linear transformation $T$, $T$ reaches all vectors in the target space, that is:$$\text{surjective}\iff T(\vec{a}):\mathbb{R}^{n} \mapsto \mathbb{R}^{n}$$
    Then this implies that this linear transformation reaches **all** of $\mathbb{R}^{n}$. Or, in the converse, a function is not surjective if it does not reach all of $\mathbb{R}^{n}$. 
    In terms of a geometric interpretation, then for some $A\vec{x}=\vec{b}$, the column space of $A$ with respects to the dimension $\mathbb{R}^{n}$ of $\vec{x}$, then the column space of $A$ does not reach all of $\mathbb{R}^{n}$. 
+
+# Lecture Notes (21) 
+> Written on 11-30
+
+## Inverse Transformation
+Recall that Linear Transformations require themselves to be Injective and Surjective. Recall as well, that Linear Transformations are essentially Matrix Multiplication operations. 
+
+As such, For some square Matrix $A$ ($n \times n$), we notate that $A$ is an invertible matrix $A^{-1}$, such that: 
+
+$$
+AA^{-1} =A^{-1}A= I
+$$
+That is, if given a system $A\vec{x}=\vec{b}$, then: 
+
+$$
+\begin{align}
+A\vec{x}  & = \vec{b} \\
+\cancel{ A^{-1}A }\vec{x} & = A^{-1}\vec{b}  & A^{-1}A = I\\
+\vec{x}  & =A^{-1}\vec{b}
+\end{align}
+$$
+That is: 
+$$
+\vec{x} :>
+$$

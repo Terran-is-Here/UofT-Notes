@@ -10,7 +10,7 @@ Week:
 ---
 Hub: [[ESC103 Hub]]
 Previous: [[18— Numerical Solutions to Second Order Differential Equations]]
-Next: [[20 — Inverse Matrixes]]
+Next: [[20-24 — Inverse Matrixes]]
 > [!quote] Recommended Reading 
 > [[17— Optimization, Antiderivatives and Sigma Notation]], [[19 — The Definite Integral]]
 
