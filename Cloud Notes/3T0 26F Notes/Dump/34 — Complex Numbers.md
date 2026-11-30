@@ -1,11 +1,11 @@
 ---
-updated_at: 2026-11-22T18:01:06.329-05:00
-edited_seconds: 310
+updated_at: 2026-11-30T11:43:39.854-05:00
+edited_seconds: 470
 course: ESC194H1
 tags:
   - ESC194H1
 "Lecture #": 34
-Lecture Date: 2026-11-22
+Lecture Date: 2026-11-30
 Week:
 ---
 Hub: [[ESC194 Hub]]
@@ -15,6 +15,127 @@ Next:
 > Stewart Section 5, (???), [[25 — Inverse Functions]]
 --- 
 # Lecture Notes
+Complex Numbers form quite an integral part in terms of how we solve Second Order Differential Equations. 
+## The Complex Number System
+Recall from [[02 — The Real Number System]], that from CORA, we wanted to include all solutions to algebraic numbers: 
+$$
+x^{2} = 2 \implies x = \sqrt{ 2 }
+$$
+Where this led to us including the irrational numbers into the real number system, that is to allow solutions to these values to exist. However, we do not actually have solutions to systems like these: 
+$$
+x^{2 } =-1
+$$
+We actually need to solve this kind of problem when we have to deal with second order differential equations. We need to extend our field into the Complex Numbers. To solve with the problem above, we define a new kind of value: The Imaginary Number: 
+
+> [!theorem] Complex Unit 
+> We define the unit $i$ as our complex unit, where: 
+> $$i^{2} = -1$$
+
+As such, from here, we define the field of complex numbers as the following: 
+$$
+z = a+ib
+$$
+Where $a,b \in \mathbb{R}$, we notate the complex numbers as $\mathbb{C}$, that is $z\in \mathbb{C}$. 
+* We define $a$ as the *real* part of our complex number,
+* We define $i$ as the imaginary part of our complex number
+That is: 
+$$
+\begin{align}
+ & \iff z  =a+bi \\
+ & \implies \mathrm{Re}(z) = a \\
+ & \implies \mathrm{Im}(z) = b
+\end{align}
+$$
+We normally exhibit these in terms of a plane, where we have the imaginary axis vertically, and the real axis horizontally. That is $\mathbb{R} \to x, \mathbb{I} \to y$, or more specifically, for some complex number $z$, $x\to \mathrm{Re}(z), y\to \mathrm{Im}(z)$. For instance: 
+* $(1,1) = 1 + i$  
+* $-\frac{3}{2}, \frac{1}{2} = -\frac{3}{2}, \frac{1}{2}i$
+
+We also have the following important values: 
+$$
+\begin{align}
+0 & = 0 + 0i  & \text{(the origin)}\\
+1  & = 1 + 0i  & (\text{unit vector in the reals})\\
+i & = 0 + 1i  & (\text{unit vector in the imaginary})
+\end{align}
+$$
+The plane formed by complex numbers is notated as the complex plane, notated as the following: 
+$$
+C = \{ a+ib: a,b \in \mathbb{R} \}
+$$
+
+### Polar Representation
+We can also express our complex number in a polar representation. Note that for some polar number $z=a + bi$, we can also notate it as the angular and magnitude component of a vector leading to that point. These terms actually have specific names: 
+
+ > [!theorem] Modulus 
+ > The Modulus of some complex number $z = a + bi$ is represented as the following: 
+ > $$|z| = |a+ib| = \sqrt{ a^{2} + b^{2} }$$
+ > In other words, it's basically Pythagorean Theorem as per usual, but **specifically** the real components of a complex number. 
+ 
+ > [!theorem] Argument
+ > The Argument of some complex number $z=a+bi$ is represented as the following: 
+ > $$\text{arg}(z) $$
+ > Where this represents the angle made with the real axis. 
+ 
+ Note that the argument is **not unique**. We can always go around a circle to point, such as: 
+$$
+\text{arg}(z) = \theta \implies \text{arg}(z) = \theta + 2k\pi, k\in \mathbb{Z}
+$$
+As such: 
+$$
+\begin{align}
+|z|\cos(\text{arg}(z))  & = \mathrm{Re}(z) = a \\
+|z|\sin(\text{arg}(z))  & = \mathrm{Im}(z) = b \\
+|z|\tan(\text{arg}(z))   & = \frac{\mathrm{Im}(z)}{\mathrm{Re}(z)} = \frac{b}{a} \iff a\neq0
+\end{align}
+$$
+
+We normally notate $|z| = r$, or essentially some radius, then: 
+$$
+r = |z| = \sqrt{ a^{2} + b^{2} }
+$$
+From this, we can construct our polar representation as the following: 
+$$
+\begin{align}
+z & = a+bi \\
+\implies z & = r\cos \theta + ir\sin\theta & r\cos\theta = a, r\sin\theta = b
+\end{align}
+$$
+
+
+This can be seen in the following examples: 
+$$
+\begin{align}
+|2|  & = z &  \text{arg}(2) &  = 0 \\
+|1 + i| & = \sqrt{ 2 } &  arg(1+i)  & = \frac{\pi}{4} \\
+|i| & = 1 & arg(i) & = \frac{\pi}{2} \\
+|-\sqrt{ 3 } + i|  & =\sqrt{ 2 } & arg(-\sqrt{ 3 } + i) & = \frac{5\pi}{6}
+\end{align}
+$$
+### Complex Conjugates 
+We define the Conjugate as reflecting the sign of our function across the real axis: 
+$$
+\begin{align}
+z  & = a + bi \\
+\bar{z} & = a-bi
+\end{align}
+$$
+Where we notate a conjugate symbolically by the addition of a bar over a variable being applied. This can be seen in the following examples: 
+$$
+\begin{align}
+z   = 2-3i  & \implies \bar{z} = 2+3i \\
+z  = 2 &  \implies \bar{z} = 2 \\
+z=-3i & \implies \bar{z} = 3i
+\end{align}
+$$
+## Complex Arithmetic 
+Consider the two following complex numbers: 
+$$
+\begin{align}
+z = a+bi, w = c+di
+\end{align}
+$$
+We notate the following operations
+
 
 ---
 # Pre-Lecture Notes

@@ -1,6 +1,6 @@
 ---
-updated_at: 2026-11-30T11:24:45.508-05:00
-edited_seconds: 1390
+updated_at: 2026-11-30T11:25:53.936-05:00
+edited_seconds: 1410
 course: ESC194H1
 tags:
   - ESC194H1
@@ -224,10 +224,9 @@ Where we have an Oscillating , then:
 $$
 \begin{align}
 Q(t)  & = e^{-(t/RC)}\left[ \int \frac{e^{t/RC}\alpha \sin(\beta t)}{R}\,dt\right] +A e^{-(t/RC)} \\
-\vdots & \text{ Requires integration by parts...} \\
+\vdots &  & \text{ Requires integration by parts...} \\
  & \to \int e^{\alpha u}\sin\beta u \,du  = \frac{e^{au}}{(a^{2}+b^{2})}(a\sin bu - b\cos bu) +C \\
- & Q =\frac{\frac{\alpha}{R}}{\left( \frac{1}{RC} \right)^{2} + \beta^{2}}\left( -\frac{1}{RC} \right)
-
+ & Q =\frac{\frac{\alpha}{R}}{\left( \frac{1}{RC} \right)^{2} + \beta^{2}}\left( -\frac{1}{RC}\sin\beta t - \beta \cos\beta t \right) + Ae^{-(t/RC)}
 \end{align}
 $$
 
