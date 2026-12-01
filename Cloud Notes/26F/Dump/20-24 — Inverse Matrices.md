@@ -1,6 +1,6 @@
 ---
-updated_at: 2026-11-30T12:46:47.127-05:00
-edited_seconds: 720
+updated_at: 2026-12-01T17:29:15.884-05:00
+edited_seconds: 980
 course: ESC103H1
 tags:
   - ESC103H1
@@ -196,3 +196,108 @@ $$
 \end{align}
 $$
 
+# Lecture Notes (22)
+> Written on 12-01 (december, how queerious)
+
+Recall that when we perform a linear transformation (or multiplying by a matrix), we denote that it is invertible if it is injective and surjective. 
+* Or, in other words, RREF of an invertible matrix $A$ is the identity matrix. 
+## Deriving The Inverse of a Matrix
+We use Gaussian Elimination to find the inverse of a matrix. Recall that [[14 — Gaussian Elimination]] gives us: 
+$$
+\begin{align}
+EA\vec{x} & = E\vec{b}
+\end{align}
+$$
+Recall that we wanted to get this where $EA =I$, which was the goal of Gaussian Elimination (getting to RREF), thus $E=A^{-1}$ by definition. We can see this when: 
+
+$$
+\begin{align}
+AA^{-1}  & =I \\
+E_{1}AA^{-1} & =E_{1}I \\
+ & \vdots \\
+E_{k}E_{k-1}\dots E_{2}E_{1}AA^{-1} & = E_{k}E_{k-1}\dots E_{2}E_{1}I
+\end{align}
+$$
+Where get this system into the RREF, recalling that if $A$ is invertible, then $R_{0} A =I = EA$, thus we have: 
+$$
+A^{-1} = E_{k}E_{k-1}\dots E_{2}E_{1}I
+$$
+Or in other words: 
+$$
+A^{-1} = E_{k}E_{k-1}\dots E_{2}E_{1}
+$$
+### Example
+For instance, for a 2x2 matrix: 
+$$
+\begin{align}
+
+
+\left[\begin{array}{cc|cc}
+ a & b & 1 & 0 \\
+ c & d & 0 & 1
+\end{array} \right] & R_{2}: R_{2} - \frac{c}{a}r_{1} \\
+\left[\begin{array}{cc|cc}
+ a & b & 1 & 0 \\
+ 0 & d-\frac{bc}{a} & -\frac{c}{a} & 1
+\end{array} \right] \\
+\left[\begin{array}{cc|cc}
+a & b & 1 & 0 \\
+0 & \frac{ad-bc}{a} & -\frac{c}{a} & 1  
+\end{array} \right] & \iff ad-bc = 0, \text{A is not invertible} 
+\end{align}
+$$
+> Note that for our matrix $A$, where $A=\begin{bmatrix}a & b\\c & d\end{bmatrix}$, then it is not invertible if $\det \begin{bmatrix}a & b \\c & d\end{bmatrix} = ad-bc = 0 \implies$ this matrix is not invertible. Continuing our row reduction, then: 
+
+$$
+\begin{align}
+\left[\begin{array}{cc|cc}
+ a & b & 1 & 0 \\
+ 0 & \frac{ad-bc}{a} & -\frac{c}{a} & 1
+\end{array} \right] & R_{2}: R_{2} * \frac{a}{ad-bc} \\
+\left[\begin{array}{cc|cc}
+ a & b & 1 & 0 \\
+ 0 & 1 & -\frac{c}{ab-bc} & \frac{a}{ad-bc}
+\end{array} \right] & R_{1}: R_{1} - bR_{2} \\
+\left[\begin{array}{cc|cc}
+ a & 0 & 1+\frac{bc}{ab-bc}  & -\frac{ba}{ad-bc} \\
+ 0 & 1 & -\frac{c}{ab-bc} & \frac{a}{ad-bc}
+\end{array} \right] & R_{1}: \frac{R_{1}}{a} \\
+\left[\begin{array}{cc|cc}
+ 1 & 0 & \frac{d}{ab-bc} & -\frac{ab}{ad-bc} \\
+ 0 & 1 & -\frac{c}{ad-bc} & \frac{a}{ad-bc}
+\end{array} \right]
+\end{align}
+$$
+Or in other words: 
+$$
+A = \begin{bmatrix}
+a & b\\c & d
+\end{bmatrix}
+$$
+Then it's inverse is defined my
+$$
+A^{-1} = \frac{1}{ad-bc} \begin{bmatrix}
+d & -b\\-c & a
+\end{bmatrix}
+$$
+Or: 
+$$
+A = \begin{bmatrix}
+a & b\\c & d
+\end{bmatrix} \implies A^{-1} =\frac{1}{\det A}\begin{bmatrix}
+a & -b\\-c & a
+\end{bmatrix}
+$$
+> [!ila] Note
+> For an invertible matrix $A$, we can represent it as: 
+> $$A^{-1} = E_{k}E_{k-1}\dots E_{2}E_{1}$$
+
+From the idea above, then: 
+$$
+A = (A^{-1})^{-1} = (E_{k}E_{k-1}\dots E_{2}E_{1})^{-1}
+$$
+Or, recalling our properties from earlier: 
+$$
+=E_{k}^{-1}E_{k-1}^{-1}\dots E_{2}^{-1}E_{1}^{-1}
+$$
+Noting that these are also elementary matrices, where the implication is simply having the operation occur in the reverse order. 
