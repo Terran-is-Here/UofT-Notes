@@ -1,6 +1,6 @@
 ---
-updated_at: 2026-09-25T13:25:22.259-04:00
-edited_seconds: 610
+updated_at: 2026-11-30T17:55:22.968-05:00
+edited_seconds: 650
 course:
 tags:
   - ESC194H1
@@ -8,7 +8,8 @@ tags:
 Lecture Date: 2026-09-21
 Week: 3
 created:
-Created:  September 21st 2026, 10:49:06 am
+Created: September 21st 2026, 10:49:06 am
+cards-deck: 26F::ESC194
 ---
 Hub: [[ESC194 Hub]]
 Previous: [[06 — Precise Limit Definition]]
@@ -154,3 +155,8 @@ $$
 
 $$
 From our squeeze theorem above, $\lim_{ x \to 0 }-x^2 = \lim_{ x \to 0 }x^2 = 0$, implying that $\lim_{ x \to 0 }x^2\sin\left( \frac{1}{x} \right)=0$. 
+
+---
+# Anki Cards
+
+What is the squeeze theorem?::If we have some functions arranged in the following: $g(x)\leq f(x)\leq h(x)$, and if $\lim_{ x \to c }g(x)=\lim_{ x \to c }f(x)=L$, then $\lim_{ x \to c }f(x)=L$. 

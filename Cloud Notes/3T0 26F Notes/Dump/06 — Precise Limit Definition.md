@@ -1,6 +1,6 @@
 ---
-updated_at: 2026-11-30T17:51:13.784-05:00
-edited_seconds: 2040
+updated_at: 2026-11-30T17:57:33.088-05:00
+edited_seconds: 2070
 course: ESC194H1
 tags:
   - ESC194H1
@@ -9,6 +9,28 @@ Lecture Date: 2026-09-21
 Week: 3
 created:
 Created: September 14th 2026, 9:42:17 pm
+cards-deck: 26F::ESC194
+flashcards:
+  q-v6sn:
+    hash: xe9fz5fm
+  q-cnxz:
+    hash: uqsdafpv
+  q-hu9q:
+    hash: iarqq3bx
+  q-33ab:
+    hash: 3cqqe5we
+  q-yee3:
+    nid: 1796079495553
+    hash: tcew9neg
+    sync: jugvvva9
+  q-t9et:
+    nid: 1796079495641
+    hash: uqsdafpv
+    sync: 67jrxjzd
+  q-vtvj:
+    nid: 1796079495704
+    hash: iarqq3bx
+    sync: gt5xyqnm
 ---
 Hub: [[ESC194 Hub]]
 Previous: [[05 — The Limit of a Function]]
@@ -466,9 +488,21 @@ Note that for one-sided limits, the bounds of $\delta$'s inequality change, whil
 # Anki Cards
 
 What is the $\epsilon-\delta$ definition for a *finite* limit?::$$\lim_{ x \to a } f(x) = L\\\implies \forall\epsilon>0,\exists\delta>0\text{s.t.}\\0<|x-a|<\epsilon \implies |f(x)-L|<\epsilon$$
+^q-33ab
+
+
+
 How do we show that a limit *doesn't* exist?::Show that there exists choices of $\epsilon$ where the limit does not exist. 
+^q-yee3
+
 
 What is the $\epsilon-\delta$ definition for a limit to positive infinity?::$$\lim_{ x \to c } f(x) = \infty\\\implies \forall N, \exists\delta>0\text{s.t. }\\0<|x-a|<\delta \implies f(x)>N$$
+^q-t9et
 
-What is the $\epsilon-\delta$ definition for a limit to negative infinity?::$$\lim_{ x \to c } f(x) = \infty\\\implies \forall N, \exists\delta>0\text{s.t. }\\0<|x-a|<\delta \implies f(x)>N$$
+
+
+What is the $\epsilon-\delta$ definition for a limit to negative infinity?::$$\lim_{ x \to c } f(x) = -\infty\\\implies \forall N, \exists\delta>0\text{s.t. }\\0<|x-a|<\delta \implies f(x)<N$$
+^q-vtvj
+
+
 

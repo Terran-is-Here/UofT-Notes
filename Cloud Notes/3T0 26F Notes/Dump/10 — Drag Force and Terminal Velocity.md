@@ -15,10 +15,7 @@ flashcards:
     nid: 1796077474790
     hash: yzn4twvf
     sync: aqb7xidk
-  q-wuv4:
-    nid: 1796077628988
-    hash: eapffecc
-    sync: c4vxqmn2
+  q-wuv4: { nid: 1796077628988, hash: x3s3aiir, sync: nwvqd4kh }
 ---
 Hub: [[PHY180 Hub]]
 Previous: [[9 — Friction and Centripetal Force]]
