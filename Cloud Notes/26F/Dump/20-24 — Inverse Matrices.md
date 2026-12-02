@@ -1,6 +1,6 @@
 ---
-updated_at: 2026-12-01T17:29:15.884-05:00
-edited_seconds: 980
+updated_at: 2026-12-01T17:33:09.987-05:00
+edited_seconds: 1000
 course: ESC103H1
 tags:
   - ESC103H1
@@ -300,4 +300,12 @@ Or, recalling our properties from earlier:
 $$
 =E_{k}^{-1}E_{k-1}^{-1}\dots E_{2}^{-1}E_{1}^{-1}
 $$
-Noting that these are also elementary matrices, where the implication is simply having the operation occur in the reverse order. 
+Noting that these are also elementary matrices, where the implication is simply having the operation occur in the reverse order. With this, we get the set of Inverse Matrix Theorems: 
+## Inverse Matrix Theorem
+For some square $n\times n$ matrix $A$, $A$ is invertible if: 
+1. $A\vec{x}=\vec{b}$ has only one unique solution to $\vec{x} \to \vec{b}$. 
+2. $A\vec{x}=\vec{0}$ has only one unique solution, where $\vec{x}=\vec{0}$. 
+3. $A\vec{x}=\vec{b}$ is always consistent.
+   Note that this only really becomes equivalent to our above statements in the general case if and only if $A$ is a square matrix. 
+4. the RREF of $A$ is $I_{n}$, that is an identity matrix of size $n\times n$. 
+5. $A$ is expressible as a product of elementary matrices. 
