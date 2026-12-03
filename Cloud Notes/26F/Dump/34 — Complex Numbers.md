@@ -10,7 +10,7 @@ Week:
 ---
 Hub: [[ESC194 Hub]]
 Previous: [[33 — Linear Equations]]
-Next: [[35 — Second Order Differential Equations]]
+Next: [[35 — Homogenous Second Order Differential Equations]]
 > [!quote] Recommended Reading 
 > Stewart Section 5, (???), [[25 — Inverse Functions]]
 --- 
