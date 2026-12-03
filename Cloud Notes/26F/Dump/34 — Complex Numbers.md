@@ -1,6 +1,6 @@
 ---
-updated_at: 2026-11-30T12:16:26.719-05:00
-edited_seconds: 680
+updated_at: 2026-12-03T14:09:25.757-05:00
+edited_seconds: 700
 course: ESC194H1
 tags:
   - ESC194H1
@@ -231,6 +231,12 @@ $$
 $$
 Note that this takes a similar form to how we defined our Logarithmic functions, where a function of a product can be broken up as the sum of the functions. 
 
+# Lecture Notes (2)
+ > [!caution] Note
+ > From here, this was written on 12-03. 
+
+ Consider now if we had a larger prod
+ 
 
 
 
