@@ -22,7 +22,12 @@ Next: [[34 — Energy and Power of a Wave, Wave Interference]]
 
 
 Waves carry energy from place to place through a medium (a medium can be modelled as a finite amount of simple harmonic oscillators connected to each other). 
-
+## Equations 
+Alternatively, recall how in our pre-lecture notes, we defined our wave as a pure function of $x,t$: 
+$$
+f(x,t)
+$$
+If we recall from
 
 ---
 # Pre-Lecture Notes

@@ -1,6 +1,6 @@
 ---
-updated_at: 2026-11-29T19:50:47.570-05:00
-edited_seconds: 1000
+updated_at: 2026-12-03T10:17:05.912-05:00
+edited_seconds: 1010
 course: PHY180H1
 tags:
   - PHY180H1
@@ -124,7 +124,7 @@ E_{T\lambda} = \frac{1}{4}\mu A^{2}\omega^{2}\lambda + \frac{1}{4}\mu A^{2}\omeg
 $$
 And the average power for this is in terms of the time to travel one wavelength, or in other words, some period $T$, thus: 
 $$
-P_{avg} = \frac{E_{T\lambda}}{T} = \frac{\mu A^{2}\omega^{2}}{4} \frac{\lambda}{T} = \frac{1}{4}\mu A^{2}\omega^{2}v
+P_{avg} = \frac{E_{T\lambda}}{T} = \frac{\mu A^{2}\omega^{2}}{2} \frac{\lambda}{T} = \frac{1}{2}\mu A^{2}\omega^{2}v
 $$
 
 ### Intensity 
