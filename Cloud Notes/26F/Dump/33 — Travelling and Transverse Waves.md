@@ -1,6 +1,6 @@
 ---
-updated_at: 2026-11-30T16:45:32.652-05:00
-edited_seconds: 830
+updated_at: 2026-12-03T10:34:19.310-05:00
+edited_seconds: 910
 course: PHY180H1
 tags:
   - PHY180H1
@@ -27,7 +27,33 @@ Alternatively, recall how in our pre-lecture notes, we defined our wave as a pur
 $$
 f(x,t)
 $$
-If we recall from
+If we recall from kinematics that we can actually represent this instead with: 
+$$
+x = x_{0} - vt
+$$
+Then: 
+$$
+f(x,t) = f(x_{0}-vt)
+$$
+To generalize this to a sinusoidal wave, we multiply the term by a term of $\frac{2\pi}{\lambda}$, thus: 
+$$
+\begin{align}
+\frac{2\pi}{\lambda}(x_{0} - vt)  & = \frac{2\pi}{\lambda}x_{0} - \frac{2\pi}{\lambda}vt & v = \frac{\lambda}{T} \\
+ & =\frac{2\pi}{\lambda}x_{0} - \frac{2\pi}{\cancel{ \lambda }}* \frac{\cancel{ \lambda }}{T}vt &  & \frac{2\pi}{T} = \dot{\theta}= \omega \\
+\theta& =\frac{2\pi}{\lambda}x_{0} - \omega t  & \frac{2\pi}{\lambda}  = k \\
+\implies f(kx_{0}-\omega t)
+\end{align}
+$$
+Where this returns to us the same property we derived earlier within our equations below. Note that we plug this into a term, there $v=\lambda T$, then: 
+* $\frac{2\pi}{\lambda}=k$ (Representing the wave number)
+* $\frac{2\pi}{T}=\omega$ (representing angular frequency)
+* $A$ is the maximum distance of a point of the medium from it's equilibrium position
+* $v=\frac{\omega}{k}$ (representing wave speed) 
+In terms of the wave, we can ave the following: 
+$$
+y = A\sin(kx-\omega t + \phi)
+$$
+
 
 ---
 # Pre-Lecture Notes
