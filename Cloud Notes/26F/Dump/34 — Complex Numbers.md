@@ -1,6 +1,6 @@
 ---
-updated_at: 2026-12-03T14:09:25.757-05:00
-edited_seconds: 700
+updated_at: 2026-12-03T14:31:26.725-05:00
+edited_seconds: 900
 course: ESC194H1
 tags:
   - ESC194H1
@@ -10,7 +10,7 @@ Week:
 ---
 Hub: [[ESC194 Hub]]
 Previous: [[33 — Linear Equations]]
-Next:
+Next: [[35 — Second Order Differential Equations]]
 > [!quote] Recommended Reading 
 > Stewart Section 5, (???), [[25 — Inverse Functions]]
 --- 
@@ -235,7 +235,135 @@ Note that this takes a similar form to how we defined our Logarithmic functions,
  > [!caution] Note
  > From here, this was written on 12-03. 
 
- Consider now if we had a larger prod
+ Consider now if we had a larger product of complex numbers, such as the following: 
+$$
+ \left| z_{1}z_{2}z_{3}\dots z_{i}\right| = \left| z_{1}\right|\left| z_{2}\right|\dots |z_{n}|
+$$
+But note that the argument simply becomes the sum of the corresponding angle coefficients: 
+$$
+\text{arg}(z_{1}z_{2}z_{3}\dots z_{n}) = \text{arg}(z_{1}) + \text{arg}(z_{2}) + \dots + \text{arg}(z_{n})
+$$
+Consider now that for some given complex number: 
+$$
+z = a + ib
+$$
+Multiplying by a term of $i$ is equivalent to rotating by 90 degrees, and multiplying by two $i$ is equivalent to rotating by 180 (or in other words, $\frac{\pi}{2}$ rad). From here, we can see De Moivre's Theorem.. 
+## De Moivre's Theorem
+De Moivre's Theorem is defined as the following. Let the following be defined: 
+$$
+\begin{align}
+z  & = \cos\theta + i\sin\theta \implies |z| = 1, \text{arg}(z) = \theta \\
+ & \implies |z^{n}| = |z|^{n} = 1 \\
+ & \implies \text{arg}(z^{n}) =n \text{arg}(z) = n\theta \\
+ & \implies(\cos\theta + i\sin\theta)^{n} = \cos(n\theta) + i\sin(n\theta)
+\end{align}
+$$
+For instance: 
+$$
+\begin{align} 
+(\cos(\theta) + i\sin(\theta))^{n}  & = \cos(n\theta) + i\sin(n\theta) & n=2 \\
+(\cos(\theta) + i\sin(\theta))^{2}  & = \cos(2\theta) + i\sin(2\theta) \\
+(\cos ^{2}\theta - \sin ^{2}(\theta) )  + i(2\cos\theta \sin\theta)  & = \cos(2\theta) + i\sin(2\theta) \\
+\implies \cos(2\theta) & = \cos ^{2}(\theta) -\sin ^{2}(\theta) \\
+\implies \sin(2\theta) & = 2\sin(\theta)\cos(\theta)
+\end{align}
+$$
+## Reciprocals & Division
+We also have the following in terms of the reciprocal of a complex number: 
+$$
+\begin{align}
+z^{-1} = \frac{1}{z} = \frac{1}{a+ib} = \frac{a-ib}{(a^{2}+b^{2})} = \frac{\bar{z}}{|z|^{2}}
+\end{align}
+$$
+Consider as well that: 
+$$
+\left| \bar{z}\right| = \left| z\right|
+$$
+and that
+$$
+\text{arg}(\bar{z}) = -\text{arg}(z)
+$$
+Then we see that: 
+$$
+\left| \frac{1}{z}\right| = \frac{|\bar{z}|}{\left| z\right|^{2}} = \frac{1}{|z|}
+$$
+And: 
+$$
+\text{arg}\left( \frac{1}{z} \right) = -\text{arg}(z)
+$$
+
+Extending this to two complex numbers, then: 
+$$
+\frac{z}{w} = \frac{z\bar{w}}{|w|^{2}} = \frac{(a+ib)(c-id)}{c^{2}+d^{2}}
+ $$
+ Then: 
+$$
+ \left| \frac{z}{w}\right| = \frac{|z|}{|w|}
+$$
+and
+$$
+\text{arg}\left( \frac{z}{w} \right) = \text{arg}(z) - \text{arg}(w)
+$$
+For instance: 
+$$
+\begin{align}
+\frac{3+2i}{4-i} = \frac{(4+i)(3+2i)}{4^{2}+1^{2}} = \frac{(12-2) + i(3+8)}{17}
+\end{align}
+$$
+## Complex Exponentials 
+Consider now the following expression: 
+$$
+e^{ix} =? 
+$$
+What does this equate to? We note that currently, our logarithm isn't defined for this: 
+$$
+\ln(e^{ix}) = iz \implies e^{ix} = \ln ^{-1}(ix) ?
+$$
+Euler Noted the following similarities of both functions: 
+
+$$
+\begin{align}
+f(x) & = e^{ix} & g(x) = \cos (x) + i\sin(x) \\
+f'(x) & = ie^{ix} & g'(x) =-\sin(x) +i\cos(x)  = i(g(x)) \\
+f(0)  & =0 & g(0) = 0
+\end{align}
+$$
+Euler suggested that $g(x)$ and $f(x)$ may very well be pointing towards the same function. That is: 
+$$
+f(x) = g(x) \implies e^{ix} = \cos(x) + i\sin(x)
+$$
+> [!ila] Note
+> For our current values, we implicitly assumed that we know how to take the derivatives to complex numbers. We don't actually know this is true yet in terms of the course. 
+
+For now, we will assume this holds true. We note this as Euler's Formula: 
+
+> [!theorem] Euler's Formula
+> $$e^{i\theta} = \cos\theta + i\sin\theta$$
+
+We thus also have the following properties: 
+$$
+e^{z} = e^{a+ib} = e^{a}(\cos(b) + i\sin(b))
+$$
+For instance: 
+$$
+e^{i\pi} = \cos \pi + i\sin \pi = -1 
+$$
+Alternatively rewritten as:
+$$
+e^{i\pi} + 1 = 0
+$$
+Consider the following example as well: 
+$$
+\begin{align}
+e^{1 - i \frac{\pi}{2}} = e\left( \cos \frac{\pi}{2} - i\sin\left( \frac{\pi}{2} \right) \right) = -ie
+\end{align}
+$$
+Consider the following expression too..?? 
+$$
+1 = \sqrt{ 1  }= \sqrt{ (-1)^{2} } = \sqrt{ -1 }^{2} = i^{2} = -1 ..? 
+$$
+
+
  
 
 
