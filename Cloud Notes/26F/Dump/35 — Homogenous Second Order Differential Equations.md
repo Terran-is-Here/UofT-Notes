@@ -1,6 +1,6 @@
 ---
-updated_at: 2026-12-04T13:27:19.472-05:00
-edited_seconds: 490
+updated_at: 2026-12-04T13:28:22.671-05:00
+edited_seconds: 500
 course: ESC194H1
 tags:
   - ESC194H1
@@ -11,7 +11,7 @@ cards-deck: 26F::ESC194
 ---
 Hub: [[ESC194 Hub]]
 Previous: [[34 — Complex Numbers]]
-Next: [[]]
+Next: [[36 — Non-Homogeneous Linear Equations]]
 > [!quote] Recommended Reading 
 > ??? Somewhere. I don't know. 
 > [[17 — Numerical Solutions to First Order Differential Equations]] (ESC103) 
