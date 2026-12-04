@@ -1,6 +1,6 @@
 ---
-updated_at: 2026-12-04T13:46:50.685-05:00
-edited_seconds: 240
+updated_at: 2026-12-04T13:58:49.058-05:00
+edited_seconds: 370
 course: ESC194H1
 tags:
   - ESC194H1
@@ -138,3 +138,75 @@ Consider that our $\phi(x)$ could have multiple components:
 $$
 y'' + ay' + by = \phi_{1}(x) + \phi_{2}(x)
 $$
+Since this is a linear equation, we can solve these independently: 
+$$
+\begin{align}
+y_{p_{1}}'' + ay_{p_{1}}' + by_{p_{1}} = \phi_{1}(x) \\
+y_\text{p2}'' + ay_\text{p2}' + by_\text{p2}= \phi_{2} & (x)
+\end{align}
+$$
+Then our solution is essentially the sum of the solutions: 
+$$
+y = y_\text{p1} + y_\text{p2}
+$$
+
+For example, consider the following example: 
+$$
+y'' + y = \sin(x)
+$$
+Where $y_{c} = C_{1}\cos(x) + C_{2}\sin(x)$
+Note that $\phi(x) = \sin(x)$, then if $y_{c}=C_{1}\cos(x)+C_{2}\sin (x)$ we end up by one of our terms disappearing. To deal with this, we simply multiply by x: 
+
+$$
+y_\text{p} = A\cos(x) + B\sin(x) \implies Ax\cos(x) + Bx\sin(x)
+$$
+For instance: 
+$$
+y'' - y' -6y v= e^{-2x}
+$$
+Then we find our Aux equation: 
+$$
+r^{2} - r - 6 = 0 \implies r_{1}=-2, r_{2}=3
+$$
+Thus: 
+$$
+y_{c} = C_{1}e^{-2x} + C_{2}e^{3x}
+$$
+But note that the complimentary solution has our trial solution, thus we put a term of $x$ in front of our terms: 
+$$
+y_{p} = Axe^{-2x}
+$$
+Thus: 
+$$
+\begin{align}
+y_{p}  & = Axe^{-2x} \\
+y'_{p}  & = Ae^{-2x} - 2Axe^{-2x} \\
+y''_{p} & = -2Ae^{-2x} -2Ae^{-2x} + 4Axe^{-2x} \\
+ & =(4Ax-4A)e^{-2x}
+\end{align}
+$$
+Plugging this into our NHLEDE, then: 
+$$
+\begin{align}
+(4Ax-4A)e^{-2x} - (A-2Ax)e^{-2x} - 6Axe^{-2x} = e^{-2x} \\
+xe^{-2x}: 4A + 2A - 6A= 0 \implies 0=0\text{ (ok!)} \\
+e^{-2x}: -4A - A =1 \implies A=-\frac{1}{5}
+\end{align}
+$$
+Satisfying our conditions, then we set $A=-\frac{1}{5}$, thus our solution is therefore: 
+$$
+y = -\frac{1}{5}xe^{-2x} + C_{1}e^{-2x} +C_{2}e^{3x}
+$$
+## Variation of Parameters (Method) 
+The Variation of Parameters is a process in which we approach a solution to a 2nd order NHLE. Consider the following: 
+$$
+y'' + ay' + by = 0 \implies y_{c}=C_{1}y_{1}(x) + C_{2}y_{2}(x)
+$$
+Where we simply recall the solution of a complimentary equation, constants multiplied by our solutions. 
+
+The Method of Variation of Parameters essentially states that our function will have a similar form, but we instead substitute functions into our constant terms: 
+
+$$
+y'' + ay' + by = \phi(x) \implies y_{p} = U_{1}(x)y_{1}(x) + U_{2}(x)y_{2}(x)
+$$
+Where our job is to now solve for $U_{1}(x),U_{2}(x)$. 
