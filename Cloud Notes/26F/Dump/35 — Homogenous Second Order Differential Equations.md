@@ -1,6 +1,6 @@
 ---
-updated_at: 2026-12-03T14:57:23.516-05:00
-edited_seconds: 300
+updated_at: 2026-12-04T13:27:19.472-05:00
+edited_seconds: 490
 course: ESC194H1
 tags:
   - ESC194H1
@@ -81,10 +81,16 @@ $$
 Note that exponentials are never 0, thus we evaluate the quadratic inside to solve for 0 (where the solutions are our terms for our coefficients): 
 $$
 \begin{align}
-r^{2} -ar + b  & = 0 \\
+r^{2} +ar + b  & = 0 \\
 r & = \frac{-a\pm \sqrt{ a^{2}-4b }}{2}
 \end{align}
 $$
+> [!ila] Accessory Equation
+> Note that the equation we had above: 
+> $$r^{2}+ar+b$$
+> Is an accessory equation defined from:
+> $$y'' + ay' + by = 0$$
+
 We need to break this up per case depending on what that discriminant gives us: 
 
 > Case 1: $a^{2}-4b >0$
@@ -152,3 +158,119 @@ y & = C_{1}e^{(\alpha+i\beta)x} + C_{2}e^{(\alpha-i\beta)x} \\
 \end{align}
 $$
 Where we set $A = C_{1}+C_{2}$, and $B = i(C_{1}-C_{2})$. 
+
+For instance, consider the following example: 
+$$
+\begin{align}
+y'' - 3y' + 4y  & =0  \\
+\implies r^{2} -3r +4  & \implies r = \frac{3\pm \sqrt{ 9-16 }}{2}\\ \\
+r  & = \frac{3}{2} \pm i\sqrt{ \frac{7}{2} }\\
+ y & = e^{\frac{3}{2}x}\left( A\cos\left( \sqrt{ \frac{7}{2}x } \right) + B\sin\left( \sqrt{ \frac{7}{2}x } \right)x \right)
+\end{align}
+$$
+## Solving for Constants
+> [!caution] Note
+> This section of the note was written on the Friday Lecture. 
+### IVPs 
+For this case, we provide the initial value for our two derivatives: 
+$$
+y(x_{0}) = y_{0}\\
+y'(x_{0}) = y_{1}
+$$
+That is, the initial value, and slope of a function at some desired point. 
+### BVPs (Boundary Value Problems) 
+We are given two values at some certain points: 
+$$
+\begin{align}
+y(x_{0}) = y_{0} \\
+y(x_{1})=y_{1}
+\end{align}
+$$
+Or
+$$
+\begin{align}
+y'(x_{0}) =y_{0} \\
+y'(x_{1})=y_{1}
+\end{align}
+$$
+Note that unlike IVPs, BVPs may not always have solutions. 
+
+Take the following
+$$
+\begin{align}
+y'' + y' - 2y  & = 0 \\
+y(0)  & =2 \\
+y'(0)  & =5
+\end{align}
+$$
+Solving for auxillary and our solution: 
+$$
+\begin{align}
+r^{2} + r - 2 & =0 \\
+r_{1}=1, r_{2} & =-2 \\
+y &(x)=C_{1}e^{x} + C_{2}e^{-2x}
+\end{align}
+$$
+Finding the derivative: 
+$$
+\begin{align}
+y'(x) & = C_{1}e^{x}-2C_{2}e^{-2x}
+\end{align}
+$$
+Plugging in our initial conditions: 
+$$
+\begin{align}
+y(0) =C_{1}+C_{2} & = 2  \\
+y'(0) = C_{1}-2C_{2} & =5
+\end{align}
+$$
+Solving the system , then $C_{1}=3$, $C_{2}=-1$, thus: 
+$$
+y=3e^x - e^{-2x}
+$$
+
+Consider now the following system: 
+$$
+\begin{align}
+y'' + 4y' + 5y  & =0  \\
+y(0) & = 1, y\left( \frac{\pi}{2} \right)= 0
+\end{align}
+$$
+Finding the auxiliary equation: 
+$$
+\begin{align}
+r^{2} + 4r + 5  & = 0 \\
+\implies r & = \frac{-4\pm \sqrt{ 16-4(5) }}{2} \implies r = -2\pm i \\
+\beta & = \frac{\sqrt{4 }}{2} = 1 \\
+\alpha & = -2
+\end{align}
+$$
+Then our general solution is thus: 
+$$
+\begin{align}
+y= e^{-2x}(A\cos(x) + B\sin(x))
+\end{align}
+$$
+We now need to fit our boundary conditions: 
+$$
+\begin{align}
+y(0) = 1(A\cos(1) + B\sin(0)) = A  & = 1 \\
+y\left( \frac{\pi}{2} \right) =e^{-\pi}\left( A\cos\left( \frac{\pi}{2} \right) + B\sin(1) \right) =e^{-\pi}B & =0 \\
+\implies B =0 \\
+\implies y & =e^{-2x}(\cos(x))
+\end{align}
+$$
+
+Consider now another boundary expression: 
+$$
+y(\pi)=0
+$$
+Then: 
+$$
+\begin{align}
+y(0) = 1(A\cos(1) + B\sin(0)) = A  & = 1  \\
+y(\pi)) = e^{-2\pi}(A(-1)+B(0)) = -Ae^{-2\pi} & =0 \\
+\implies A & =0\land 1\dots
+\end{align}
+$$
+Note that we don't have constraints to $B$, and $A = 0,1$ at the same time. Thus there exists no possible conditions where we can satisfy our following boundary conditions. 
