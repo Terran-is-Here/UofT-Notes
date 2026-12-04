@@ -1,6 +1,6 @@
 ---
-updated_at: 2026-12-04T16:16:05.150-05:00
-edited_seconds: 1030
+updated_at: 2026-12-04T16:27:15.573-05:00
+edited_seconds: 1080
 course: PHY180H1
 tags:
   - PHY180H1
@@ -15,6 +15,16 @@ Next: [[35 — Standing Waves]]
 > Section 16.3 - 16.5 of University Physics
 --- 
 # Lecture Notes
+## Wave Reflections
+When a wave reaches a hard boundary (a fixed end that does not move), particles which want to move above equilibrium position are pulled down by the fixed end in order to prevent that end in moving. 
+
+In other words, the same wave is transferred in the opposite direction with the opposite relative amplitude (i.e. an upward pulse will return back upsidedown.)
+
+When a particle reaches a (soft boundary), the end can freely move upwards. Lack of vertical resistance from a pole makes the corresponding fixed end reach an amplitude of twice of the amplitude of the pulse. 
+
+When a particle reaches a boundary with a different density, a slower wave pulse is transmitted to the thicker string, and a smaller downward wave pulse is reflected back onto the thin string. 
+
+(You can see this with the reflection of light within glass). This is partially analogous to hitting a wave boundary; although the total energy in the system is still held constant. 
 
 ---
 # Pre-Lecture Notes
