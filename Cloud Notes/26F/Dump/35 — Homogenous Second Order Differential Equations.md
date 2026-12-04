@@ -1,6 +1,6 @@
 ---
-updated_at: 2026-12-03T14:52:04.161-05:00
-edited_seconds: 260
+updated_at: 2026-12-03T14:57:23.516-05:00
+edited_seconds: 300
 course: ESC194H1
 tags:
   - ESC194H1
@@ -128,6 +128,27 @@ Consider now the following example:
 $$
 \begin{align}
 y'' - 6y' + 9y  & = 0 \\
-\text{auxillary} \implies (r^{2}-6r + )
+\text{auxillary} \implies (r^{2}-6r + 9) & =(r-3)^{2} = 0 \\
+r_{1}=r_{2}=r & =3 \\
+\implies y & = C_{1}e^{3x} + c_{2}xe^{3x}
 \end{align}
 $$
+
+> Case 3 $a^{2} -4b <0$
+> In this case, our discriminant would give us a complex root: 
+> $$\begin{align}r_{1} & =\alpha + i\beta \\r_{2} = \bar{r_{1}} & = \alpha-i\beta\end{align}$$
+> Where
+> $$\alpha = -\frac{a}{2}, \beta = \frac{\sqrt{ 4b-a^{2}}}{2}$$
+> Recalling Euler's Formula:
+> $$e^{i\theta}= \cos\theta + i\sin\theta$$
+> Thus: 
+
+$$
+\begin{align}
+y & = C_{1}e^{(\alpha+i\beta)x} + C_{2}e^{(\alpha-i\beta)x} \\
+ & =C_{1}e^{\alpha x}(\cos\beta x +i\sin\beta x) + C_{2}e^{\alpha x}(\cos\beta x - i\sin\beta x) \\
+ & =e^{\alpha x}[(C_{1}+C_{2})\cos\beta x + i(C_{1}-C_{2})\sin\beta x] \\
+ & = e^{\alpha x}(A\cos\beta x + B\sin\beta x)
+\end{align}
+$$
+Where we set $A = C_{1}+C_{2}$, and $B = i(C_{1}-C_{2})$. 
