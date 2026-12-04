@@ -1,6 +1,6 @@
 ---
-updated_at: 2026-12-03T10:17:05.912-05:00
-edited_seconds: 1010
+updated_at: 2026-12-04T14:48:38.822-05:00
+edited_seconds: 1020
 course: PHY180H1
 tags:
   - PHY180H1
@@ -8,7 +8,7 @@ tags:
 Lecture Date: 2026-12-04
 Week:
 ---
-Hub: [[PHY180 Hub]]
+	Hub: [[PHY180 Hub]]
 Previous: [[33 — Travelling and Transverse Waves]]
 Next: [[35 — Standing Waves]]
 > [!quote] Recommended Reading 
