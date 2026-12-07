@@ -1,6 +1,6 @@
 ---
-updated_at: 2026-12-07T11:47:26.611-05:00
-edited_seconds: 840
+updated_at: 2026-12-07T11:54:56.783-05:00
+edited_seconds: 930
 course: ESC194H1
 tags:
   - ESC194H1
@@ -341,7 +341,7 @@ u_{2} & = 3\int \cos(x)\sin(x)\sin(2x)\,dx  =\frac{3}{2}\int \sin ^{2}(2x)\,dx \
 \implies y_{p} & = -\frac{3}{2}\cos(x)\sin ^{4}(x) + \frac{3}{16}(4x-\sin(4x))\sin(x)
 \end{align}
 $$
-### Physical Examples 
+## Physical Examples 
 ### Mechanical Vibrations
 Recall the concept of spring-based oscillations, that is: 
 $$
@@ -405,11 +405,47 @@ $$
 x= Ae^{- \frac{c}{2m}t}\sin(\omega t+\phi_{0})
 $$
 
-If our descriminant is positive, then: 
+If our discriminant is positive, then: 
 $$
 \begin{align}
 r_{1} &  = \frac{-c+\sqrt{ c^{2}-4km }}{2m} \\
 r_{2} & = \frac{-c - \sqrt{ c^{2}-4km }}{2m} \\
 \implies x & = C_{1}e^{r_{1}t} + C_{2}e^{r_{2}t}
+\end{align}
+$$
+
+And noting if our discriminant is equal to 0, then: 
+$$
+C^{2}=4km \implies r=-\frac{c}{2m}
+$$
+### Forced Vibration
+Consider now the case in which a force applied was applied in an oscillating motion, that is: 
+$$
+F_{a} = F_{0}\cos(\gamma t)
+$$
+Thus:
+$$
+x'' + \omega^{2}x = \frac{F_{0}}{m}\cos(\gamma t)
+$$
+Where $\omega^{2}=\frac{k}{m}$, considering the following cases, then: 
+$$
+\gamma \neq \omega
+$$
+Solving via Undetermined Coefficients: 
+$$
+\begin{align}
+x_{p}  & = \frac{\frac{F_{0}}{m}}{\omega^{2}-\gamma^{2}}\cos(\gamma t) \\
+x & =A\sin(\omega t+\phi_{0}) + \frac{\frac{F_{0}}{m}}{\omega^{2}-\gamma^{2}}\cos (\gamma t)
+\end{align}
+$$
+Considering the other case: 
+$$
+\gamma = \omega
+$$
+Thus, solving it, we get the following: 
+$$
+\begin{align}
+x_{p}  & = \frac{F_{0}}{2\omega m}t\sin\omega t \\
+x   & = A\sin(\omega t+\phi_{0}) + \frac{F_{0}}{2\omega m}t\sin(\omega t)
 \end{align}
 $$
