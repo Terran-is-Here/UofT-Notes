@@ -1,6 +1,6 @@
 ---
-updated_at: 2026-12-07T11:27:54.481-05:00
-edited_seconds: 610
+updated_at: 2026-12-07T11:47:26.611-05:00
+edited_seconds: 840
 course: ESC194H1
 tags:
   - ESC194H1
@@ -312,15 +312,104 @@ $$Thus:
 $$
 y_c = Acos(x) +Bsin(x)
 $$
+
 Solving our particular equation: 
-$a$
-$$
-align
 $$
 \begin{align}
 y_{p}  & = u_{1}(x)\cos(x) + u_{2}(x)\sin(x) \\
  \\
 u_{1}'\cos(x) + u_{2}'\sin(x) & =0  \\
 -u_{1}' \sin(x) + u_{2}' \cos(x)  & = 3\sin(x)\sin(2x)
+\end{align}
+$$
+
+$$$$
+Solving this system thus gives us that: 
+$$
+\begin{align}
+u_{1}'  & = -\frac{y_{2}\phi}{y_{1}y_{2}' - y_{2}y_{1}'} = \frac{-\sin(x)3\sin(x)\sin(2x)}{\cos(x)\cos(x)-\sin(x)(-\sin(x))} = -3\sin ^{2}(x)\sin (2x) \\
+u_{2}' & = \frac{y_{1}\phi}{y_{1}y_{2}' - y_{2}y_{1}'} = 3\cos(x)\sin(x)\sin(2x)
+\end{align}
+$$
+Solving this, then we find that: 
+$$
+\begin{align}
+u_{1} & = -3\int \sin ^{2}(x)\sin(2x)\,dx = -3\int(\sin ^{2}x)(2\sin x\cos x)\,dx  \\
+ & =-6\int \sin ^{3}(x)\cos(x)\,dx = -\frac{3}{2}\sin ^{4}(x) \\
+u_{2} & = 3\int \cos(x)\sin(x)\sin(2x)\,dx  =\frac{3}{2}\int \sin ^{2}(2x)\,dx \\
+ & = \frac{3}{2}\int \frac{1}{2}(1-\cos(4x))\,dx = \frac{3}{4}\left( x-\frac{1}{4}\sin(4x) \right) \\
+\implies y_{p} & = -\frac{3}{2}\cos(x)\sin ^{4}(x) + \frac{3}{16}(4x-\sin(4x))\sin(x)
+\end{align}
+$$
+### Physical Examples 
+### Mechanical Vibrations
+Recall the concept of spring-based oscillations, that is: 
+$$
+F = -kx(t)
+$$
+And with Newton's Second Law, thus: 
+
+$$
+mx'' + kx = 0
+$$
+Or: 
+$$
+x'' +\omega^{2}x = 0
+$$
+Where we set that $\omega^{2} = \frac{k}{m}$. We note that this is a trivial system to solve, as: 
+$$
+r^{2} + \omega^{2} = 0 \implies r = \pm i\omega
+$$
+Our solution is thus: 
+$$
+x_{t} = C_{1}\cos(\omega t) + C_{2}\sin(\omega t)
+$$
+Re-expressing this in terms of a sign shift, where we recall the angle sub formula: 
+$$
+\begin{align}
+\sin(\omega t + \phi_{1}) &  = \sin(\omega)\cos(\phi_{1}) + \cos(\omega)\sin(\phi_{1}) \\
+ & =A\sin(\omega t ) + B\cos(\omega t) \\
+x(t)  & = A\sin(\omega t + \phi_{0}) & A = \text{amplitude} >0, \phi_{0} &  = \text{phase shift}
+\end{align}
+$$
+
+
+### Dampened Vibration
+This is the same solution for simple harmonic motion that we derived in [[30 — Simple Harmonic Motion]]. Consider now the concept of *dampened* vibration, where we have a force of friction proportional to the velocity: 
+
+$$
+F_{f} = -cx'
+$$
+Thus expressing this in our system from earlier: 
+$$
+x'' +\frac{c}{m}x' + \frac{k}{m}x =0
+$$
+Solving this system's aux equation: 
+$$
+r^{2} + \frac{c}{m}r + \frac{k}{m} = 0 \implies r = \frac{-C \pm \sqrt{ c^{2}-4km }}{2m}
+$$
+Noting that if our discriminant becomes negative, we find that: 
+$$
+r = -\frac{C}{2m} \pm i\omega, \omega=\frac{\sqrt{ 4km-c^{2}}}{2m}
+$$
+Thus: 
+$$
+x = e^{-\frac{c}{2m}t}(C_{1}\cos(\omega t) + C_{2}\sin(\omega t))
+$$
+Alternatively: 
+$$
+x = Ae^{-\left( \frac{c}{2m} \right)t}(C_{1}\cos(\omega t) + C_{2}\sin(\omega t))
+$$
+Using our earlier definition, then setting $C_{2}=0$ gives us: 
+$$
+x= Ae^{- \frac{c}{2m}t}\sin(\omega t+\phi_{0})
+$$
+
+If our descriminant is positive, then: 
+$$
+\begin{align}
+r_{1} &  = \frac{-c+\sqrt{ c^{2}-4km }}{2m} \\
+r_{2} & = \frac{-c - \sqrt{ c^{2}-4km }}{2m} \\
+\implies x & = C_{1}e^{r_{1}t} + C_{2}e^{r_{2}t}
 \end{align}
 $$
