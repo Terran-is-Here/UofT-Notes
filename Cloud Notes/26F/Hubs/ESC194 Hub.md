@@ -1,6 +1,6 @@
 ---
-updated_at: 2026-11-30T17:28:40.272-05:00
-edited_seconds: 20
+updated_at: 2026-12-07T11:07:39.003-05:00
+edited_seconds: 30
 course: ESC194H1
 ---
 # Calculus 101 Hub 
