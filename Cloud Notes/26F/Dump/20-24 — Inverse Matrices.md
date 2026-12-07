@@ -1,6 +1,6 @@
 ---
-updated_at: 2026-12-01T17:33:09.987-05:00
-edited_seconds: 1000
+updated_at: 2026-12-07T12:17:12.172-05:00
+edited_seconds: 1010
 course: ESC103H1
 tags:
   - ESC103H1
@@ -10,7 +10,7 @@ Week:
 ---
 Hub: [[ESC103 Hub]]
 Previous: [[19,20 — Boundary Value Problems]] 
-Next: Final Unit! No more note sets from here! 
+Next: [[25 — Review Lecture]]
 
 > [!caution] Note
 > This is an extended noteset for this topic. 
