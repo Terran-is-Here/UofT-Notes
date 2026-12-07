@@ -1,6 +1,6 @@
 ---
-updated_at: 2026-12-05T11:57:24.606-05:00
-edited_seconds: 380
+updated_at: 2026-12-07T11:27:54.481-05:00
+edited_seconds: 610
 course: ESC194H1
 tags:
   - ESC194H1
@@ -12,7 +12,7 @@ Created: December 4th 2026, 1:28:21 pm
 ---
 Hub: [[ESC194 Hub]]
 Previous: [[35 — Homogenous Second Order Differential Equations]]
-Next: N/A 
+Next: N/A (Last Lecture)
 
 --- 
 # Lecture Notes
@@ -210,3 +210,117 @@ $$
 y'' + ay' + by = \phi(x) \implies y_{p} = U_{1}(x)y_{1}(x) + U_{2}(x)y_{2}(x)
 $$
 Where our job is to now solve for $U_{1}(x),U_{2}(x)$. 
+
+# Lecture Notes (2) 
+> [!caution] Note
+> This section was written in the final 12-07 lecture. 
+
+## Continuing Variation of Parameters
+Recall that for a NHLDE: 
+$$
+y'' + Ay' + By = \phi(x)
+$$
+We noted that under Variation of Parameters, the particular solution can be expressed as the following: 
+$$
+y_{p} = U_{1}(x)y_{1}(x) + U_{2}(x)y_{2}(x)
+$$
+Noting that if we differentiate this, we find that: 
+$$
+\begin{align}
+y_{p}'  & = U_{1}y_{1}' + U_{1}'y_{1} + U_{2}y_{2}' + U_{2}'y_{2} \\
+ & = (U_{1}y_{1}' + U_{2}y_{2}') + \underbrace{ (U_{1}' y_{1} + U_{2}'y_{2}) }_{ \text{Assume = 0} }
+\end{align}
+$$
+In other words, we solve the following, then: 
+$$
+\begin{align}
+U_{1}'y_{1} + U_{2}'y_{2}  & = 0 \\
+\therefore y'_{p}= u_{1}y_{1}' + u_{2}y_{2}' 
+\end{align}
+$$
+Taking the second derivative, then: 
+$$
+y''_{p} = u_{1}y_{1}'' + u_{1}' y_{1}' + u_{1}y_{2}'' + u_{1}'y_{2}'
+$$
+Plugging these both into our expression above, then: 
+$$
+\begin{align}
+y'' + Ay' + By  & = \phi(x)  \\
+(u_{1}y_{1}'' + u_{1}'y_{1}' + u_{1}y_2'' + u_{1}'y_{2}') + A(u_{1}y_{1}' + u_{2}y_{2}') + B(u_{1}y_{1} + u_{2}y_{2})  & = \phi(x) \\
+\underbrace{ (y_{1}'' + ay_{1}' + by_{1}) }_{ =0 }u_{1} + \underbrace{ (y_{2}'' + ay_{2}' + by_{2}) }_{ =0 }u_{2} + (u_{1}'y_{1}' + u_{2}'y_{2}') & = \phi(x) \\
+\implies u_{1}'y_{1}' + u_{2}'y_{2}' & =\phi(x)
+\end{align}
+$$
+Note as well that from earlier, we find the following linear system: 
+$$
+\begin{align}
+u_{1}y_{1}' + u_{2}y_{2}'  & = 0  \\
+u_{1}'y_{1}' + u_{2}'y_{2}' & = \phi(x)
+
+\end{align}
+$$
+### Example
+For instance, take the following: 
+$$
+y'' + y' - 2y = e^{x}
+$$
+Solving our complimentary equation: 
+$$
+r^{2} + r - 2 = 0 \implies r_{1} = 1, r_{2}=-2
+$$
+Then: 
+$$
+y_{c} = C_{1}e^x{} + C_{2}e^{-2x} \implies y_{1}=e^{x}, y_{2}=e^{-2x}
+$$
+Then plugging this into our corresponding particular equation which we defined above: 
+$$
+\begin{align}
+u_{1}'(e^{x}) + u_{2}'(-2e^{-2x}) & = e^{x} \\
+u_{1}'(e^{x}) + u_{2}'(e^{-2x}) & =0 \\
+\implies u_{2}'e^{-2x} & = -u_{1}'e^{2x} \\
+\implies u_{1}'e^{x} + 2u_{1}'e^{x}  & = e^{x}
+\end{align}
+$$
+Thus we find that: 
+$$
+\begin{align}
+\implies 3u_{1}' = 1 \implies u_{1}' = \frac{1}{3} \implies a_{1} = \frac{x}{3} \\
+\therefore u_{2}' e^{-2x } = -\frac{1}{3}e^{x} \\
+\implies u_{2}' = \frac{1}{3}e^{3x }\implies u_{2} = \frac{1}{9}e^{3x}
+\end{align}
+$$
+Thus: 
+$$
+y_{p} = \frac{1}{3}xe^{x} - \frac{1}{9}e^{3x}e^{-2x} = \frac{1}{3}xe^{x} -\frac{1}{9}e^{x}
+$$
+And combining this, then
+$$
+y = C_{1}e^{x } + C_{2}e^{-2x} + \frac{1}{3}xe^{x}
+$$
+
+
+
+Consider now the following: 
+$$
+y'' + y = 3\sin(x)\sin(2x)
+$$
+
+Solving the auxillary: 
+$$
+r^{2} + 1 = 0 \implies r = \pm i
+$$Thus: 
+$$
+y_c = Acos(x) +Bsin(x)
+$$
+Solving our particular equation: 
+$a$
+$$
+align
+$$
+\begin{align}
+y_{p}  & = u_{1}(x)\cos(x) + u_{2}(x)\sin(x) \\
+ \\
+u_{1}'\cos(x) + u_{2}'\sin(x) & =0  \\
+-u_{1}' \sin(x) + u_{2}' \cos(x)  & = 3\sin(x)\sin(2x)
+\end{align}
+$$
