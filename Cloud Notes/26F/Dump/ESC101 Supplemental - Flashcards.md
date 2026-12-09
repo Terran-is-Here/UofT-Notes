@@ -1,6 +1,6 @@
 ---
-updated_at: 2026-12-08T22:07:54.776-05:00
-edited_seconds: 270
+updated_at: 2026-12-08T22:26:19.886-05:00
+edited_seconds: 290
 course: ESC101H1
 tags:
   - ESC101H1
@@ -43,6 +43,14 @@ What is the long-form of PUBS?:: Purpose, Unknown, Background, Set-Up.
 What is PUBS used for?:: Setting up an introduction to a section effectively. Purpose sets up the point (claim), Unknown is often *implied*, Background provides the necessary reader information, and set-up sets up the rest of a document. 
 
 Relate Pugh Charts with Toulmin:: N/A. 
+
+What is a Pugh Chart?:: A matrix-based representation of comparing a reference design with other designs with their corresponding ECs. 
+
+What is the use of a Pugh Chart?:: Used for converging onto a specific value. 
+
+How are Pugh Charts related with other parts of the Design Report?:: Pugh Charts rely on values derived from a Measurement Matrix, which is defined from research. 
+
+What is the point of a Pugh Chart?:: To point towards a design which, using our evaluation criteria, seems like the most effective at it's intended task. 
 
 Relate Toulmin to the concept of writing itself. :: Answers include structuring concepts, professional engineering writing, etc. 
 
