@@ -1,6 +1,6 @@
 ---
-updated_at: 2026-11-30T17:27:51.596-05:00
-edited_seconds: 650
+updated_at: 2026-12-08T23:05:14.930-05:00
+edited_seconds: 670
 course: PHY180H1
 tags:
   - PHY180H1
@@ -13,9 +13,12 @@ cards-deck: 26F::PHY180
 flashcards:
   q-qwjy:
     nid: 1796077474790
-    hash: yzn4twvf
-    sync: aqb7xidk
-  q-wuv4: { nid: 1796077628988, hash: x3s3aiir, sync: nwvqd4kh }
+    hash: ibngm7uh
+    sync: h6pd5pgh
+  q-wuv4:
+    nid: 1796077628988
+    hash: x3s3aiir
+    sync: js6utkns
 ---
 Hub: [[PHY180 Hub]]
 Previous: [[9 — Friction and Centripetal Force]]
@@ -91,7 +94,7 @@ If any of these are true, then the following equation is more accurate for model
 # Anki Cards
 
 What are two expressions for ==Drag Force==? 
-{1:General Drag Force} is given by {1:$\frac{1}{2}C\rho v^{2}$}  and {2:Stokes' Law} uses {2:$5\pi r\eta v$} for it's term of drag force. 
+{1:General Drag Force} is given by {1:$\frac{1}{2}C\rho Av^{2}$}  and {2:Stokes' Law} uses {2:$5\pi r\eta v$} for it's term of drag force. 
 ^q-qwjy
 
 When can we use Stokes' Law over General Drag Force?::We use Stokes' law if our object is decently small, low velocity, or $\rho _\text{fluid} > \rho _\text{Air}$. If not, we use the general drag force expression. 
