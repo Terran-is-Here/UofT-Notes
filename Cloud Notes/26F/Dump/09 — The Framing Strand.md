@@ -11,7 +11,7 @@ Created:  September 29th 2026, 9:16:07 am
 ---
 Hub: [[ESC101 Hub (Praxis)]]
 Previous: [[08 — Teamwork]]
-Next: [[26 or something - Pugh Charts]]
+Next: [[ESC101 Supplemental - Flashcards]]
 
 --- 
 # Lecture Notes
