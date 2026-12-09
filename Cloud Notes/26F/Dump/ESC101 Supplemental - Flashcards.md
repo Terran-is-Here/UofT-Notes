@@ -1,6 +1,6 @@
 ---
-updated_at: 2026-12-08T21:57:37.453-05:00
-edited_seconds: 230
+updated_at: 2026-12-08T22:07:54.776-05:00
+edited_seconds: 270
 course: ESC101H1
 tags:
   - ESC101H1
@@ -16,7 +16,7 @@ Next: N/A
 
 --- 
 # Anki Cards
-This section is purely for *anki* cards. Mainly since I didn't really take notes during Praxis. 
+This section is purely for *anki* cards. Mainly since I didn't really take notes during Praxis. That's on me :blehh: (probably why I didn't do that well in it to begin with) 
 
 What does a Morph Chart do?:: Allows us to compare the means to achieve a feature / function to the goal / feature that we want to design. In other words, a short-chart on the means to do some action. 
 
@@ -44,4 +44,10 @@ What is PUBS used for?:: Setting up an introduction to a section effectively. Pu
 
 Relate Pugh Charts with Toulmin:: N/A. 
 
-Relate Toulmin to the concept of writing itself. :: Answe
+Relate Toulmin to the concept of writing itself. :: Answers include structuring concepts, professional engineering writing, etc. 
+
+What is proxy testing?:: Using a proxy to measure a design's value for evaluations and comparisons. 
+
+What are the differences between a Piecewise Comparison, Measurement and Pugh Chart?:: A piecewise comparison is an initial pass at 
+
+What is the difference between Authority and authority?:: Authority is the assumption that one sole person is the source of all information, whilst authority considers that there could be multiple varying sources to a topic. 
