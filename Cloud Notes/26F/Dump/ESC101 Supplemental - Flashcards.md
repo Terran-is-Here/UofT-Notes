@@ -1,6 +1,6 @@
 ---
-updated_at: 2026-12-08T22:50:14.986-05:00
-edited_seconds: 330
+updated_at: 2026-12-09T17:41:33.379-05:00
+edited_seconds: 360
 course: ESC101H1
 tags:
   - ESC101H1
@@ -186,4 +186,5 @@ What is a Pairwise Comparison Matrix? :: A PCM Gives a high-level comparison ove
 
 What does it mean to "frame with the claim?":: To arrange a sentence deductively, that is to lead off with the idea being presented and *then* build off evidence. 
 ^q-excm
+What is a SCAMPER Chart?:: Substitute, Combine, Adapt, Modify, Put to Another Use, Eliminate , Reverse
 
