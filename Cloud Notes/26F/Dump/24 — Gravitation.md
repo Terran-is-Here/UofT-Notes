@@ -1,13 +1,13 @@
 ---
-updated_at: 2026-11-13T16:24:35.153-05:00
-edited_seconds: 1030
+updated_at: 2026-12-11T11:56:29.739-05:00
+edited_seconds: 1040
 course: PHY180H1
 tags:
   - PHY180H1
 "Lecture #": 24
 Lecture Date: 2026-10-27
 Week: 9
-Created:  October 27th 2026, 1:12:26 pm
+Created: October 27th 2026, 1:12:26 pm
 ---
 Hub: [[PHY180 Hub]]
 Previous: [[22 and 23 — Static Equilibrium and Elasticity]]
