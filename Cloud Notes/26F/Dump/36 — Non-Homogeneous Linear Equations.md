@@ -1,6 +1,6 @@
 ---
-updated_at: 2026-12-07T11:54:56.783-05:00
-edited_seconds: 930
+updated_at: 2026-12-12T13:30:46.761-05:00
+edited_seconds: 940
 course: ESC194H1
 tags:
   - ESC194H1
@@ -12,7 +12,7 @@ Created: December 4th 2026, 1:28:21 pm
 ---
 Hub: [[ESC194 Hub]]
 Previous: [[35 — Homogenous Second Order Differential Equations]]
-Next: N/A (Last Lecture)
+Next: [[ESC195 Hub]]. [[01 — Review]]
 
 --- 
 # Lecture Notes
