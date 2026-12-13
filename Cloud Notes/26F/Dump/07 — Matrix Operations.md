@@ -1,13 +1,13 @@
 ---
-updated_at: 2026-09-29T17:56:01.484-04:00
-edited_seconds: 700
+updated_at: 2026-12-13T16:45:44.845-05:00
+edited_seconds: 710
 course: ESC103H1
 tags:
   - ESC103H1
 "Lecture #": 7
 Lecture Date: 2026-09-29
 Week: 4
-Created:  September 29th 2026, 5:12:54 pm
+Created: September 29th 2026, 5:12:54 pm
 ---
 Hub: [[ESC103 Hub]]
 Previous: [[06 — Solving Linear Equations, Intro to Matrices]]
@@ -96,20 +96,16 @@ x_{1}+0x_{2}+0x_{3} = b_{1} = 1 \implies x_{1}&=1 & \tag{1}\\
 2x_{1} + 4x_{2} + 0x_{3} = b_{1} = -2 \implies x_{2}&=-1 \tag{2} \\
 3x_{1}+5x_{2}+6x_{6} =4\implies x_{3}&=1 \tag{3}
 \end{align}
-
 $$
+
 Note that the following planes represent the following: 
 * $(1)$ represents a plane in $\mathbb{R}^3$ with a normal vector of $\begin{bmatrix}1\\0\\0\end{bmatrix}$. 
 * $(2)$ represents a plane in $\mathbb{R}^3$ with a normal vector of $\begin{bmatrix}2\\4\\0\end{bmatrix}$
 * $(3)$ represents a plane in $\mathbb{R}^3$ with a normal vector of $\begin{bmatrix}3\\5\\6\end{bmatrix}$
 And the resulting equation for $\vec{x}$:
-$$
-
-\vec{x} = \begin{bmatrix}
+$$\vec{x} = \begin{bmatrix}
 1\\-1\\1
-\end{bmatrix}
-
-$$
+\end{bmatrix}$$
 Gives us the *point* in $\mathbb{R}^3$ where these planes intersect. Or in other words, the concept of satisfying all 3 equations is equivalent to finding a point that lies within all 3 planes. 
 
 > [!ila] In-Lecture Addendum / Important Idea
