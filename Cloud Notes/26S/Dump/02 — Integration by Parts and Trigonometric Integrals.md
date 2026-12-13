@@ -1,9 +1,10 @@
 ---
-updated_at: 2026-12-12T13:47:10.271-05:00
-edited_seconds: 190
-course:
+updated_at: 2026-12-13T13:53:35.562-05:00
+edited_seconds: 340
+course: ESC195S1
 tags:
-"Lecture #": 0
+  - ESC195S1
+"Lecture #": 2
 Lecture Date: 2026-12-12
 Week:
 cards-deck: 26S::ESC195
@@ -47,6 +48,16 @@ This is what we define as the *formula* for integrating by parts:
 > [!theorem] Integration By Parts
 > $$\int u\,dv = uv - \int v\,du$$
 > Where $u,v$ are functions, and $du = u'\,dx$ and $dv=v'\,dx$
+
+In terms of actually applying this, given some expression: 
+$$
+\int f(x)g(x)\,dx
+$$
+Can we express $g(x)$ as the derivative of some other function? That is can we express $g(x) = w'(x)$, then: 
+$$
+\int f(x)g(x) = \int f(x)w'(x) = f(x)w(x) -\int w(x)f'(x)\,dx
+$$
+Note that the problem on the right side may also result in the additional use of another application of the Integration by Parts formula. 
 ### Examples
 Consider the following expression: 
 $$
@@ -65,6 +76,35 @@ $$
 $$
 
 Consider now the following expression: 
+$$
+\int x^{2}e^{x}\,dx
+$$
+Noting that we can express $f'(x) = e^{x} \iff f(x)  =e^{x}$, then using the integration by parts formula: 
+$$
+\begin{align}
+\int x^{2}e^{x} \,dx = x^{2}e^{x} - \int 2xe^{x}\,dx
+\end{align}
+$$
+Noting as well now that to integrate the expression on the right, we have that if we set $f'(x) = e^{x} \iff f(x) = e^{x}$, then: 
+$$
+\begin{align}
+\int x^{2}e^{x}\,dx  & = x^{2}e^{x}-\int 2xe^{x}\,dx & f'(x) = e^{x} \implies f(x) = e^{x} \\
+\int x^{2}e^{x}\,dx & = x^{2}e^{x} - \left[ 2xe^{x} - \int 2e^{x}\,dx \right]  & \int 2e^{x}\,dx = 2e^{x}  +C_{1}\\
+\int x^{2}e^{x}\,dx & = x^{2}e^{x} - 2xe^{x }+ 2e^{x} + -2C_{1} \\
+ & = e^{x}(x^{2}-2x+2)  +C & C = -2C_{1}
+\end{align}
+$$
+
+Consider now as well the following expression: 
+$$
+\int e^{x}\sin x\,dx
+$$
+Considering that if we set $f'(x) = \sin(x) \implies f(x) = -\cos(x)$, then: 
+$$
+\int e^{x}\,\sin(x) = -e^{x}\cos(x) - \int e^{x}(-\cos(x))\,dx
+$$
+Note that if we perform the same operation again on the right side
+
 
 ---
 # Anki Cards
