@@ -1,6 +1,6 @@
 ---
-updated_at: 2026-12-13T13:53:35.562-05:00
-edited_seconds: 340
+updated_at: 2026-12-13T15:50:49.115-05:00
+edited_seconds: 560
 course: ESC195S1
 tags:
   - ESC195S1
@@ -101,9 +101,47 @@ $$
 $$
 Considering that if we set $f'(x) = \sin(x) \implies f(x) = -\cos(x)$, then: 
 $$
-\int e^{x}\,\sin(x) = -e^{x}\cos(x) - \int e^{x}(-\cos(x))\,dx
+\begin{align}
+\int e^{x}\sin(x)\,dx  & = -e^{x}\cos(x) - \int e^{x}(-\cos(x))\,dx \\
+ \int e^{x}\sin(x)\,dx& =-e^{x}\cos(x) + \int e^{x}\cos(x)\,dx
+\end{align}
 $$
-Note that if we perform the same operation again on the right side
+Note that if we perform the same operation again on the right side, we find that: 
+$$
+\begin{align}
+\int e^{x}\cos(x)\,dx & = e^{x}\sin(x) - \int e^{x}\sin(x)\,  & \iff \cos(x) = f'(x) \implies \sin(x)=f(x)
+\end{align}
+$$
+Resubstituting this into our expression, then: 
+$$
+\begin{align}
+\int e^{x}\sin(x)\,dx & = -e^{x}\cos(x) + e^{x}\sin(x) - \int e^{x}\sin(x) \\
+2\int e^{x}\sin(x)\,dx & = -e^{x}(\cos(x) - \sin(x)) \\
+\int e^{x}\sin(x)\,dx & = -\frac{1}{2}e^{x}(\cos(x)-\sin(x)) \\
+ & = \frac{e^{x}}{2}[\sin(x)-\cos(x)]
+\end{align}
+$$
+Note what occurred with this expression though. The cyclodifferentiable nature of our trigonometric functions often results in the application of Integration By Parts *returning* the same expressions for integration by parts. 
+## Integration By Parts + Definite Integrals 
+Recall from [[20 — The Fundamental Theorem of Calculus]] that we had the following definition for how a definite integral could be evaluated: 
+$$
+\int_{a}^{b}f(x)\,dx = F(b)-F(a) = \left. F(x)\right|_{a}^{b}
+$$
+Recall as well that we defined integration by parts by the following: 
+$$
+\begin{align}
+[f(x)g(x)]' & = f(x)g'(x) + f'(x)g(x) \\
+\int [f(x)g(x)]' \,dx& = \int f(x)g'(x)\,dx + \int f'(x)g(x)\,dx \\
+f(x)g(x)-\int f(x)g'(x)\,dx & \, = \int f'(x)g(x)\,dx \\
+\int f'(x)g(x) & = f(x)g(x) - \int f(x)g'(x)\,dx
+\end{align}
+$$
+Note that in terms of a definite integral, and noting that if we are integrating with the same bounds for all expressions, thus we find the following expression for Integrating by Parts with respects to an interval: 
+$$
+\int_{a}^{b}[f(x)g(x)]' \,dx = \left. f(x)g(x)\right|_{a}^{b} - \int_{a}^{b}g(x)f'(x)\,dx
+$$
+Note that the notation $\left. f(x)g(x)\right|_{a}^{b} = f(b)g(b)-  f(a)g(a)$; where the vertical bar asks us to evaluate and take the difference of our function within that interval. 
+
 
 
 ---
