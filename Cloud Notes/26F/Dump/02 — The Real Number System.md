@@ -1,6 +1,6 @@
 ---
-updated_at: 2026-11-30T17:41:54.197-05:00
-edited_seconds: 4400
+updated_at: 2026-12-14T03:21:50.204-05:00
+edited_seconds: 4410
 course: ESC194H1
 tags:
   - ESC194H1
