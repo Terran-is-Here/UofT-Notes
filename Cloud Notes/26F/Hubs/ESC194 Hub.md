@@ -1,10 +1,11 @@
 ---
-updated_at: 2026-12-07T11:07:39.003-05:00
-edited_seconds: 30
+updated_at: 2026-12-14T19:38:24.585-05:00
+edited_seconds: 40
 course: ESC194H1
 ---
 # Calculus 101 Hub 
 The Proof-Based Calculus Course™
+Next: [[ESC195 Hub]]
 ### Materials 
 * Syllabus: [[ESC194F Basic Information 2026.pdf]]
 * Textbook [[Stewart 9th Edition Textbook.pdf]]
