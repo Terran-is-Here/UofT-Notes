@@ -1,6 +1,6 @@
 ---
-updated_at: 2026-11-23T12:11:21.218-05:00
-edited_seconds: 390
+updated_at: 2026-12-15T17:51:38.049-05:00
+edited_seconds: 400
 course: ESC103H1
 tags:
   - ESC103H1
@@ -225,6 +225,6 @@ x_{n}\\y_{n}
 \end{bmatrix} + \begin{bmatrix}
 -\frac{k}{m} & -\frac{b}{m}\\1 & 0
 \end{bmatrix}\begin{bmatrix}
-x_{n+1}^{IEM}\\y_{n+1}^{IEM}
+x_{n+1}^{EM}\\y_{n+1}^{EM}
 \end{bmatrix}\right)
 $$
