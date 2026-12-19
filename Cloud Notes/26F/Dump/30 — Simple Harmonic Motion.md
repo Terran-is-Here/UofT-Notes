@@ -1,6 +1,6 @@
 ---
-updated_at: 2026-11-30T14:09:57.934-05:00
-edited_seconds: 830
+updated_at: 2026-12-18T21:21:47.672-05:00
+edited_seconds: 840
 course: PHY180H1
 tags:
   - PHY180H1
@@ -8,7 +8,7 @@ tags:
 Lecture Date: 2026-11-22
 Week:
 ---
-Hub: [[PHY180 Hub]]
+	Hub: [[PHY180 Hub]]
 Previous: [[29 — Fluid Dynamics]]
 Next: [[31 — SHM Analysis and Pendulums]]
 > [!quote] Recommended Reading 
