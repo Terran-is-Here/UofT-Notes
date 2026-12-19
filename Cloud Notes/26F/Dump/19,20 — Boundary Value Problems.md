@@ -1,6 +1,6 @@
 ---
-updated_at: 2026-11-25T11:17:31.576-05:00
-edited_seconds: 800
+updated_at: 2026-12-18T21:53:49.345-05:00
+edited_seconds: 810
 course: ESC103H1
 tags:
   - ESC103H1
@@ -8,7 +8,7 @@ tags:
 Lecture Date: 2026-11-23
 Week:
 ---
-Hub: [[ESC103 Hub]]
+	Hub: [[ESC103 Hub]]
 Previous: [[18— Numerical Solutions to Second Order Differential Equations]]
 Next: [[20-24 — Inverse Matrices]]
 > [!quote] Recommended Reading 
