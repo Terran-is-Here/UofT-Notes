@@ -1,6 +1,6 @@
 ---
-updated_at: 2026-12-18T21:53:49.345-05:00
-edited_seconds: 810
+updated_at: 2026-12-22T15:59:14.937-05:00
+edited_seconds: 820
 course: ESC103H1
 tags:
   - ESC103H1
