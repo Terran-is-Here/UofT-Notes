@@ -1,6 +1,6 @@
 ---
-updated_at: 2026-12-13T15:50:49.115-05:00
-edited_seconds: 560
+updated_at: 2026-12-26T11:47:50.483-05:00
+edited_seconds: 570
 course: ESC195S1
 tags:
   - ESC195S1
